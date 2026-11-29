@@ -4761,6 +4761,7 @@ Androstenol	C[C@]12CC[C@H]3[C@H]([C@@H]1CC=C2)CC[C@@H]4[C@@]3(CC[C@H](C4)O)C
 Neurotensin	CC[C@H](C)[C@@H](/C(=N/[C@@H](CC(C)C)C(=O)O)/O)/N=C(/[C@H](Cc1ccc(cc1)O)/N=C(/[C@@H]2CCCN2C(=O)[C@H](CCCNC(=N)N)/N=C(/[C@H](CCCNC(=N)N)/N=C(/[C@@H]3CCCN3C(=O)[C@H](CCCCN)/N=C(/[C@H](CC(=N)O)/N=C(/[C@H](CCC(=O)O)/N=C(/[C@H](Cc4ccc(cc4)O)/N=C(\[C@H](CC(C)C)/N=C(\[C@@H]5CCC(=N5)O)/O)/O)\O)\O)\O)\O)\O)\O)\O
 Picamilon	O=C(NCCCC(=O)O)c1cccnc1
 2-Naphthylamine	c12ccccc1ccc(N)c2
+Galanin	C[C@H]([C@@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC1=CC=C(C=C1)O)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)NCC(=O)N2CCC[C@H]2C(=O)N[C@@H](CC3=CNC=N3)C(=O)N[C@@H](C)C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N[C@@H](CC(=O)N)C(=O)N[C@@H](CC4=CNC=N4)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC5=CC=CC=C5)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)N)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)O)NC(=O)[C@H](CC6=CNC7=CC=CC=C76)NC(=O)CN)O
 Oxyphenbutazone	O=C2N(c1ccc(O)cc1)N(C(=O)C2CCCC)c3ccccc3.O
 Kallidin	O=C(N[C@H](C(=O)N[C@H](C(=O)O)CCC/N=C(\N)N)Cc1ccccc1)[C@H]5N(C(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H]3N(C(=O)[C@H]2N(C(=O)[C@@H](NC(=O)[C@@H](N)CCCCN)CCC/N=C(\N)N)CCC2)CCC3)Cc4ccccc4)CO)CCC5
 AL-LAD	[H][C@@]12Cc3c[nH]c4cccc(C1=C[C@@H](C(=O)N(CC)CC)CN2CC=C)c34
@@ -19285,6 +19286,7 @@ Indium(III) nitrate	[N+](=O)([O-])O[In](O[N+](=O)[O-])O[N+](=O)[O-].O.O.O
 Indium(III) nitrate	[N+](=O)([O-])O[In](O[N+](=O)[O-])O[N+](=O)[O-].O.O.O.O
 Tetrabromo-o-xylene	C1=CC=C(C(=C1)C(Br)Br)C(Br)Br
 18-Hydroxycortisol	C1(=O)CC[C@@]2([C@]3([C@H](C[C@@]4([C@@](CC[C@]4([C@@]3(CCC2=C1)[H])[H])(C(=O)CO)O)CO)O)[H])C
+Neuropeptide W	C[C@H]([C@@H](C(=O)N[C@@H](C(C)C)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCSC)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)O)NC(=O)[C@H](CC1=CNC=N1)NC(=O)[C@H](CC2=CC=C(C=C2)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H]3CCCN3C(=O)[C@H](CO)NC(=O)[C@H](C)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC4=CNC=N4)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC5=CC=C(C=C5)O)NC(=O)[C@H](CC6=CNC7=CC=CC=C76)N)O
 Iodine nitrate	[N+](=O)([O-])OI
 Δ8-Tetrahydrocannabinol	CCCCCC1=CC(=C2C3CC(=CCC3C(OC2=C1)(C)C)C)O
 GSK417651A	COC1=CC=C(C=C1)NC2=NC(=CS2)C(=O)N3CCC4=CC=CC=C4C3
@@ -25282,6 +25284,7 @@ Neuropeptide SF	C[C@@H](C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@
 Bernardame	Cc1cccc(CN/C(NCC(O)=O)=N/c2ccc(C#N)cc2)c1
 CTS-1027	C1COCCC1(CS(=O)(=O)C2=CC=C(C=C2)OC3=CC=C(C=C3)Cl)C(=O)NO
 Neuropeptide AF	C[C@@H](C(=O)NCC(=O)N[C@@H](CCC(=O)O)C(=O)NCC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(=O)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCC(=O)N)C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](C)C(=O)N4CCC[C@H]4C(=O)N[C@@H](CCC(=O)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC5=CC=CC=C5)C(=O)N)N
-F-13714	CC1=C(N=C(C=C1)CNCC2(CCN(CC2)C(=O)C3=CC(=C(C=C3)F)Cl)F)NC
 BigLEN	C[C@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@H](C)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](N)CC(C)C)CCC(O)=O)[C@@H](C)O)CCC(N)=O)C(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(N)=N)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)N1CCC[C@H]1C(=O)O
 MS21570	CNc1sc(SCc2ccccc2)nn1
+Sucrodiphenate	OC(CN/C(NC(C1=CC=CC=C1)C2=CC=CC=C2)=N\C3=CC=C(C=C3)C#N)=O
+Aramite	CC(COC1=CC=C(C=C1)C(C)(C)C)OS(=O)OCCCl
