@@ -25013,6 +25013,7 @@ Indium(I,III) iodide	[In+].I[In-](I)(I)I
 Dysprosium(II) bromide	Br[Dy]Br
 Α-Methyl-N-ethyltryptamine	CCNC(C)CC1=CNC2=CC=CC=C21
 Lutetium(III) sulfate	O.O.O.O.O.O.O.O.[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Lu+3].[Lu+3]
+Cobalt(II) tungstate	[O-][W](=O)(=O)[O-].[Co+2]
 Strontium tungstate	[O-][W](=O)(=O)[O-].[Sr+2]
 MK-7622	CC1=NC=C(C=C1)CC2=CC3=C(C4=CC=CC=C42)N=CN(C3=O)[C@H]5CCCC[C@@H]5O
 Lanthanum hydroxycarbonate	C(=O)([O-])[O-].[OH-].[La+3]
@@ -25291,3 +25292,5 @@ MS21570	CNc1sc(SCc2ccccc2)nn1
 Sucrodiphenate	OC(CN/C(NC(C1=CC=CC=C1)C2=CC=CC=C2)=N\C3=CC=C(C=C3)C#N)=O
 Aramite	CC(COC1=CC=C(C=C1)C(C)(C)C)OS(=O)OCCCl
 5,6-Dihydroxyindoline	C1CNC2=CC(=C(C=C21)O)O
+Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+].[K+]
+Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+].[K+].O.O
