@@ -9938,6 +9938,7 @@ WAY-100135	c2ccccc2C(C(=O)NC(C)(C)C)CN(CC3)CCN3c1ccccc1OC
 Riociguat	c14ncccc4c(-c(nc2N)nc(N)c2N(C)C(=O)OC)nn1Cc3ccccc3F
 Cinaciguat	c4ccccc4CCc3ccc(cc3)COc1ccccc1CCN(CCCCC(O)=O)Cc2ccc(C(=O)O)cc2
 Cyclopentadienylcobalt dicarbonyl	[cH-]1cccc1.[O+]#C[Co-](C#[O+])
+Neuropeptide S	C[C@H]([C@@H](C(=O)NCC(=O)N[C@@H](CCSC)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)N[C@@H](CCC(=O)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](C)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CO)C(=O)O)NC(=O)CNC(=O)[C@H](C(C)C)NC(=O)CNC(=O)[C@H](CC(=O)N)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC2=CC=CC=C2)NC(=O)[C@H](CO)N)O
 Chloro(cyclopentadienyl)bis(triphenylphosphine)ruthenium	c1ccc(cc1)P(c2ccccc2)c3ccccc3.c1ccc(cc1)P(c2ccccc2)c3ccccc3.c1ccc[cH-1]1.[Cl-].[Ru+2]
 Tetramethylammonium chloride	C[N+](C)(C)C.[Cl-]
 Barium sulfite	[Ba+2].[O-]S([O-])=O
@@ -25012,6 +25013,7 @@ Gallium(I,III) iodide	[Ga+].I[Ga-](I)(I)I
 Indium(I,III) iodide	[In+].I[In-](I)(I)I
 Dysprosium(II) bromide	Br[Dy]Br
 Α-Methyl-N-ethyltryptamine	CCNC(C)CC1=CNC2=CC=CC=C21
+Lutetium(III) sulfate	[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Lu+3].[Lu+3]
 Lutetium(III) sulfate	O.O.O.O.O.O.O.O.[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Lu+3].[Lu+3]
 Cobalt(II) tungstate	[O-][W](=O)(=O)[O-].[Co+2]
 Strontium tungstate	[O-][W](=O)(=O)[O-].[Sr+2]
@@ -25294,3 +25296,6 @@ Aramite	CC(COC1=CC=C(C=C1)C(C)(C)C)OS(=O)OCCCl
 5,6-Dihydroxyindoline	C1CNC2=CC(=C(C=C21)O)O
 Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+].[K+]
 Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+].[K+].O.O
+5-Amino-6-chlorochroman-8-carboxylic acid	C1CC2=C(C(=CC(=C2N)Cl)C(=O)O)OC1
+Tetrapentylammonium	CCCCC[N+](CCCCC)(CCCCC)CCCCC
+2-Chloromethcathinone	CC(C(=O)C1=CC=CC=C1Cl)NC
