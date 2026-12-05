@@ -4985,6 +4985,7 @@ Naftidrofuryl	O=C(OCCN(CC)CC)C(Cc2c1ccccc1ccc2)CC3OCCC3
 Methyl pentanoate	O=C(OC)CCCC
 Decamethylcyclopentasiloxane	C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1
 Phosmet	O=C2c1ccccc1C(=O)N2CSP(=S)(OC)OC
+Creatine-alpha ketoglutarate	CN(CC(=O)O)C(=N)N.C(CC(=O)O)C(=O)C(=O)O
 Creatine methyl ester	O=C(OC)CN(C(=[N@H])N)C
 Gallium(III) chloride	Cl[Ga](Cl)Cl
 Gallium(III) chloride	Cl[Ga-]1(Cl)[Cl+][Ga-]([Cl+]1)(Cl)Cl
@@ -7770,6 +7771,7 @@ Estrone sulfate	C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CCC4=C3C=CC(=C4)OS(=O)(=O)O
 8-Hydroxyguanosine	O=C3/N=C(/N)NC\1=C3\NC(=O)N/1C2OC(C(O)C2O)CO
 DMAI	CN(C)CCC1=C2C=CNC2=CC=C1
 Barium ferrate	[Ba++].[O-][Fe]([O-])(=O)=O
+Arginine alpha-ketoglutarate	C(C[C@@H](C(=O)O)N)CN=C(N)N.C(CC(=O)O)C(=O)C(=O)O
 Sarmentose (chemistry)	CO[C@@H]1CC(O)O[C@@H](C)[C@H]1O
 Propane-1,2,3-tricarboxylic acid	C(C(CC(=O)O)C(=O)O)C(=O)O
 Viminol	CCC(C)N(C(C)CC)CC(O)C1=CC=CN1CC2=CC=CC=C2Cl
@@ -25306,3 +25308,4 @@ Ammonium zirconium carbonate	C(=O)([O-])[O-].C(=O)([O-])[O-].[NH4+].[NH4+].[OH-]
 RTI-263	C1=CC=C(C=C1)C[C@@H](C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](CC(=O)N)C(=O)N)NC(=O)[C@H](CO)N
 TLQP-21	C[C@H]([C@@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(=O)N)C(=O)N1CCC[C@H]1C(=O)N2CCC[C@H]2C(=O)N[C@@H](CO)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC3=CN=CN3)C(=O)N[C@@H](CC4=CC=C(C=C4)O)C(=O)N[C@@H](CC5=CN=CN5)C(=O)N[C@@H](CC6=CN=CN6)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(C)C)C(=O)N7CCC[C@H]7C(=O)N8CCC[C@H]8C(=O)N[C@@H](CO)C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)N)O
 4'-Chloro-α-pyrrolidinopropiophenone	CC(C(=O)C1=CC=C(C=C1)Cl)N2CCCC2
+Cyclo(His-Pro)	C1C[C@H]2C(=O)N[C@H](C(=O)N2C1)CC3=CN=CN3
