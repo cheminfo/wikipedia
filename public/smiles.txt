@@ -11653,7 +11653,6 @@ Hentriacontylic acid	OC(CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC)=O
 Acutissimin A	OC1=C(C2=C(O)C(O)=C(O)C=C2C(O[C@@H]([C@H](OC3=O)[C@@H](O4)[C@@H](C5=C(O)C=C(O)C6=C5O[C@H](C7=CC=C(O)C(O)=C7)[C@@H](O)C6)C8=C(O)C(O)=C(O)C(C9=C3C%10=C(O)C(O)=C9O)=C8C4=O)[C@H](OC(C%11=C%10C(O)=C(O)C(O)=C%11)=O)COC%12=O)=O)C%12=CC(O)=C1O
 Terbogrel	N#CN\C(=N/C(C)(C)C)Nc2cccc(C(=C/CCCC(=O)O)\c1cccnc1)c2
 Procyanidin C1	c1cc(c(cc1[C@@H]2[C@@H](Cc3c(cc(c(c3O2)[C@H]4c5c(cc(c(c5O[C@@H]([C@@H]4O)c6ccc(c(c6)O)O)[C@H]7c8c(cc(cc8O[C@@H]([C@@H]7O)c9ccc(c(c9)O)O)O)O)O)O)O)O)O)O)O
-Dolichol monophosphate	CC(CCOP(O)(O)=O)CCC=C(C)CCC=C(C)CCC=C(C)CCC=C(C)C
 5-Ethynyl-2'-deoxyuridine	C#C\C1=C\N(C(=O)NC1=O)[C@H]2C[C@H](O)[C@@H](CO)O2
 Mevinphos	CC(=CC(=O)OC)OP(=O)(OC)OC
 Phenacaine	O(c1ccc(cc1)N\C(=N\c2ccc(OCC)cc2)C)CC
@@ -25311,3 +25310,6 @@ TLQP-21	C[C@H]([C@@H](C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CCC(=O)N)C(=O)N1CCC[C@H]1
 4'-Chloro-α-pyrrolidinopropiophenone	CC(C(=O)C1=CC=C(C=C1)Cl)N2CCCC2
 Cyclo(His-Pro)	C1C[C@H]2C(=O)N[C@H](C(=O)N2C1)CC3=CN=CN3
 Halauxifen	COC1=C(C=CC(=C1F)C2=NC(=C(C(=C2)N)Cl)C(=O)O)Cl
+Cedryl acetate	C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)OC(=O)C
+(E/Z)-aurantiol	COC(=O)C1=C(C=CC=C1)N=CCC(C)CCCC(C)(C)O
+MDPiHP	CC(C)CC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3
