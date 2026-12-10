@@ -9804,7 +9804,7 @@ Orobol	C1=CC(=C(C=C1C2=COC3=CC(=CC(=C3C2=O)O)O)O)O
 Ethylene dione	O=C=C=O
 Oxalic anhydride	O=C1OC1=O
 3',4'-Methylenedioxy-α-pyrrolidinopropiophenone	c3c1OCOc1ccc3C(=O)C(C)N2CCCC2
-4'-Methyl-α-pyrrolidinopropiophenone	CC1=CC=C(C=C1)C(=O)C(C)N2CCCC2
+MePPP	CC1=CC=C(C=C1)C(=O)C(C)N2CCCC2
 4'-Methoxy-α-pyrrolidinopropiophenone	C2CCCN2C(C)C(=O)c(cc1)ccc1OC
 Thyronine	O=C(O)[C@@H](N)Cc2ccc(Oc1ccc(O)cc1)cc2
 3,3',5-Triiodothyronamine	Ic2cc(Oc1c(I)cc(cc1I)CCN)ccc2O
@@ -10054,6 +10054,7 @@ Tetrafluoroammonium	[N+](F)(F)(F)F
 Chlormadinone acetate	CC(=O)[C@]1(CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2C=C(C4=CC(=O)CC[C@]34C)Cl)C)OC(=O)C
 2-Bromohexane	CCCCC(C)Br
 Nitrosonium octafluoroxenate(VI)	[N]#[O+].[N]#[O+].F[Xe-2](F)(F)(F)(F)(F)(F)[F]
+DPPE	C1CCN(C1)C(C2=CC=CC=C2)C(=O)C3=CC=CC=C3
 Hexaoxotricyclobutabenzene	O=C1C(=O)C2=C3C(=O)C(=O)C3=C3C(=O)C(=O)C3=C12
 Naringin dihydrochalcone	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@H]2[C@@H]([C@H]([C@@H](O[C@@H]2Oc3cc(c(c(c3)O)C(=O)CCc4ccc(cc4)O)O)CO)O)O)O)O)O
 Agaritine	[O-]C(=O)[C@@H]([NH3+])CCC(=O)NNc1ccc(cc1)CO
@@ -10714,11 +10715,11 @@ Poncirin	C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2O
 Polyozellin	CC(=O)OC1=C(OC(C)=O)C2=C(OC3=CC(O)=C(O)C=C23)C4=C1C5=CC(O)=C(O)C=C5O4
 Sakuranetin	COC1=CC(=C2C(=O)CC(OC2=C1)C3=CC=C(C=C3)O)O
 Asocainol	O(c3cc2c1c(O)c(OC)ccc1CC(N(CCc2cc3)C)CCc4ccccc4)C
-3',4'-Methylenedioxy-α-pyrrolidinobutiophenone	CCC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3
+MDPBP	CCC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3
 Α-Pyrrolidinopentiophenone	CCCC(C(C1=CC=CC=C1)=O)N2CCCC2
 Naphyrone	CCCC(C(C1=CC2=C(C=C1)C=CC=C2)=O)N3CCCC3
-4'-Methyl-α-pyrrolidinobutiophenone	C1CCCN1C(CC)C(=O)c(cc2)ccc2C
-4'-Methyl-α-pyrrolidinohexiophenone	c2cc(C)ccc2C(=O)C(CCCC)N1CCCC1
+MPBP	C1CCCN1C(CC)C(=O)c(cc2)ccc2C
+MPHP	c2cc(C)ccc2C(=O)C(CCCC)N1CCCC1
 Romidepsin	C/C=C\1/C(=O)N[C@H](C(=O)O[C@H]\2CC(=O)N[C@@H](C(=O)N[C@H](CSSCC/C=C2)C(=O)N1)C(C)C)C(C)C
 Α-Pyrrolidinobutiophenone	C2CCCN2C(CC)C(=O)c1ccccc1
 5-(2-Aminopropyl)indole	CC(N)Cc2cc1cc[nH]c1cc2
@@ -13796,7 +13797,7 @@ Manganese(II) titanate	[O-2].[O-2].[O-2].[Ti+4].[Mn+2]
 Manganese(II) molybdate	[O-][Mo](=O)(=O)[O-].[Mn+2]
 Manganese(II) telluride	[Mn]=[Te]
 Manganese(II) selenide	[Mn+2].[Se-2]
-N-Ethylnorketamine	Clc2ccccc2C1(NCC)CCCCC1=O
+Ethketamine	Clc2ccccc2C1(NCC)CCCCC1=O
 4-Methyl-2,4-bis(4-hydroxyphenyl)pent-1-ene	Oc1ccc(cc1)C(CC(/c2ccc(O)cc2)=C)(C)C
 Iron(II) chromite	O=[Cr][O-].O=[Cr][O-].[Fe+2]
 Iron(II) molybdate	[O-][Mo](=O)(=O)[O-].[Fe+2]
@@ -16396,7 +16397,7 @@ Edifenphos	CCOP(=O)(Sc1ccccc1)Sc2ccccc2
 Ximenynic acid	CCCCCCC=CC#CCCCCCCCC(=O)O
 AP20187	CCC(C1=CC(=C(C(=C1)OC)OC)OC)C(=O)N2CCCCC2C(=O)OC(CCC3=CC(=C(C=C3)OC)OC)C4=CC(=CC=C4)OCC(=O)NCC(CNC(=O)COC5=CC=CC(=C5)C(CCC6=CC(=C(C=C6)OC)OC)OC(=O)C7CCCCN7C(=O)C(CC)C8=CC(=C(C(=C8)OC)OC)OC)CN(C)C
 Tribromoacetic acid	C(=O)(C(Br)(Br)Br)O
-2-Fluorodeschloroketamine	CNC1(CCCCC1=O)c2ccccc2F
+Fluoroketamine	CNC1(CCCCC1=O)c2ccccc2F
 4-Methoxybutyrfentanyl	CCCC(=O)N(C1CCN(CC1)CCc2ccccc2)c3ccc(OC)cc3
 Pentazine	C1=NN=NN=N1
 Ravidasvir	CC(C)[C@@H](C(=O)N1CCC[C@H]1C2=NC3=C(N2)C=C(C=C3)C4=CC5=C(C=C4)C=C(C=C5)C6=CN=C(N6)[C@@H]7CCCN7C(=O)[C@H](C(C)C)NC(=O)OC)NC(=O)OC
@@ -16499,7 +16500,7 @@ DNaM	COc1cc2ccccc2cc1[C@H]3C[C@@H]([C@H](O3)CO)O
 Silver(III) fluoride	[F-].[F-].[F-].[Ag+3]
 XJB-5-131	CC(C)CC(C=CC(Cc1ccccc1)C(=O)N2CCCC2C(=O)NC(C(C)C)C(=O)NC(CCCNC(=O)OCc3ccccc3)C(=O)NC4CC(N(C(C4)(C)C)[O])(C)C)NC(=O)OC(C)(C)C
 Uridine triacetate	CC(=O)OCC1C(C(C(O1)N2C=CC(=O)NC2=O)OC(=O)C)OC(=O)C
-4-Chloro-α-pyrrolidinovalerophenone	CCCC(C(=O)c1ccc(cc1)Cl)N2CCCC2
+4C-PVP	CCCC(C(=O)c1ccc(cc1)Cl)N2CCCC2
 Blasticidin A	CCCCCCCCCCC(CC1(C(C(C(C(O1)CC(C(C(C(C(CC(CC(CC(CC(C(C)C(C(C)C(CC(C(C)C(C(CC(C)CC(C)/C=C(\C)/C(=C/2\C(=O)CN(C2=O)C)/O)O)O)O)O)O)O)O)O)O)O)O)O)O)O)O)O)O)O)O
 ABT-737	CN(C)CC[C@H](CSc1ccccc1)Nc2ccc(cc2[N+](=O)[O-])S(=O)(=O)NC(=O)c3ccc(cc3)N4CCN(CC4)Cc5ccccc5c6ccc(cc6)Cl
 Tetrabutylammonium	CCCC[N+](CCCC)(CCCC)CCCC
@@ -20053,7 +20054,7 @@ Phenylsilver	c1ccccc1[Ag]
 ADB-HEXINACA	O=C(N[C@@H](C(C)(C)C)C(N)=O)C1=NN(CCCCCC)C2=C1C=CC=C2
 ADB-4en-PINACA	NC(=O)[C@@H](NC(=O)c1nn(CCCC=C)c2ccccc21)C(C)(C)C
 3F-PVP	CCCC(C(=O)c1cccc(F)c1)N1CCCC1
-O-2390	CCCC(C(=O)C1=CC(=C(C=C1)Cl)Cl)N2CCCC2
+DCPVP	CCCC(C(=O)C1=CC(=C(C=C1)Cl)Cl)N2CCCC2
 N-Ethylhexylone	CCCCC(NCC)C(=O)c1ccc2OCOc2c1
 Benzylone	CC(C(=O)C1=CC2=C(C=C1)OCO2)NCC3=CC=CC=C3
 Bismuth phosphide	[P-3].[Bi+3]
@@ -21861,7 +21862,6 @@ Neptunium monocarbide	[Np+4].[C-4]
 Selatogrel	CCCCOC(=O)N1CCN(CC1)C(=O)[C@H](CP(=O)(O)O)NC(=O)C2=CC(=NC(=N2)C3=CC=CC=C3)N4CC[C@@H](C4)OC
 Platinum(IV) iodide	I[Pt](I)(I)I
 Indium(I) iodide	[In]I
-Α-D2PV	C1CCN(C1)C(C2=CC=CC=C2)C(=O)C3=CC=CC=C3
 Polonium diiodide	I[Po]I
 Neptunium tetrachloride	[Np+4].[Cl-].[Cl-].[Cl-].[Cl-]
 Neptunium tetrabromide	[Np+4].[Br-].[Br-].[Br-].[Br-]
@@ -25316,3 +25316,5 @@ MDPiHP	CC(C)CC(C(=O)C1=CC2=C(C=C1)OCO2)N3CCCC3
 IP-1 (enzyme inhibitor)	Clc1nc(nc(Cl)n1)NCCn1ncc2c1nc(nc2N1CCOCC1)c1ccc(cc1)OC
 Kisspeptin-10	CC(C)C[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC1=CC=CC=C1)C(=O)N)NC(=O)CNC(=O)[C@H](CC2=CC=CC=C2)NC(=O)[C@H](CO)NC(=O)[C@H](CC(=O)N)NC(=O)[C@H](CC3=CNC4=CC=CC=C43)NC(=O)[C@H](CC(=O)N)NC(=O)[C@H](CC5=CC=C(C=C5)O)N
 Putreanine	O=C(O)CCNCCCCN
+Beta-Lactotensin	CC[C@H](C)[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC(C)C)C(=O)O)NC(=O)[C@H](CC1=CN=CN1)N
+GB-115	C1=CC=C(C=C1)CCCCCC(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N
