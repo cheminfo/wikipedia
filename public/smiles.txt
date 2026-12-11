@@ -7686,7 +7686,7 @@ Chloropentafluoroethane	FC(F)(F)C(Cl)(F)F
 Diphosphane	PP
 Alogliptin	N#Cc3ccccc3CN\1C(=O)N(C)C(=O)/C=C/1N2CCC[C@@H](N)C2
 2β-Propanoyl-3β-(4-tolyl)-tropane	CCC(=O)[C@@H]1[C@H]2CC[C@H](N2C)C[C@@H]1C3=CC=C(C=C3)C
-N,O-Dimethyl-4-(2-naphthyl)piperidine-3-carboxylate	COC(=O)C1CN(C)CCC1c3ccc2ccccc2c3
+DMNPC	COC(=O)C1CN(C)CCC1c3ccc2ccccc2c3
 FE-β-CPPIT	Clc1ccc(cc1)[C@H]5C[C@@H]2CC[C@@H](N2CCF)[C@H]5c3cc(no3)c4ccccc4
 Gallium maltolate	o1c(c(c(=O)cc1)O[Ga](Oc1c(occc1=O)C)Oc1c(occc1=O)C)C
 Racecadotril	CC(=O)SCC(CC1=CC=CC=C1)C(=O)NCC(=O)OCC2=CC=CC=C2
@@ -9836,6 +9836,7 @@ PWZ-029	ClC1=CC=C2C(C(N(CC3=C(COC)N=CN32)C)=O)=C1
 Zalospirone	O=C1N(C(=O)[C@@H]4[C@H]1[C@@H]2\C=C/[C@H]4[C@H]3\C=C/[C@@H]23)CCCCN6CCN(c5ncccn5)CC6
 Ergothioneine	S=C1N\C(=C/N1)C[C@@H](C([O-])=O)[N+](C)(C)C
 Ergothioneine	C[N+](C)(C)C(CC1=CNC(=S)N1)C(=O)[O-]
+Ergothioneine	C[N+](C)(C)[C@@H](Cc1cnc(S)n1)C(=O)[O-]
 Azetidine-2-carboxylic acid	O=C(O)[C@H]1NCC1
 Jimscaline	COC1=C(C(=C2CCC(C2=C1)CN)OC)OC
 UH-232	CCCN(CCC)[C@@H]1CCC2=C([C@@H]1C)C=CC=C2OC
@@ -12589,7 +12590,6 @@ Acivicin	Cl\C1=N\O[C@H]([C@@H](C(=O)O)N)C1
 4-Hydroxy-TEMPO	CC1(C)CC(O)CC(C)(C)N1[O]
 O-2372	CC1(C)[C@H]2[C@@H](CC(C)=CC2)C3=C(C=C(C(C)(C)CCCCC(N4CCOCC4)=O)C=C3O)O1
 Atagabalin	C[C@H]1CC(C[C@@H]1C)(CC(=O)O)CN
-Uroguanylin	C[C@H]1C(=O)N[C@H]2CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSSC[C@H](NC(=O)CNC(=O)[C@@H](NC2=O)[C@@H](C)O)C(=O)N[C@@H](CC(C)C)C(=O)O)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)C(C)C)CC(=O)N)C(C)C)CC(C)C)CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)N)N
 Humulone	O=C(\C1=C(/O)\C(=C(\O)[C@](O)(C1=O)C\C=C(/C)C)C\C=C(/C)C)CC(C)C
 18-Norabietane	C3C[C@@H]([C@@H]2CC[C@@H]1[C@H](CC[C@H](C(C)C)C1)[C@@]2(C)C3)C
 Farinomalein	CC(C)C1=CC(=O)N(C1=O)CCC(=O)O
@@ -12704,7 +12704,6 @@ ZM447439	COC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=C(C=C3)NC(=O)C4=CC=CC=C4)OCCCN5CCOCC5
 Tozasertib	CC1=CC(=NN1)NC2=NC(=NC(=C2)N3CCN(CC3)C)SC4=CC=C(C=C4)NC(=O)C5CC5
 Orteronel	O=C(NC)c2ccc1cc(ccc1c2)C4(O)c3cncn3CC4
 1-Chloropentane	CCCCCCl
-Neochlorogenic acid	O=C(O)[C@@]2(O)C[C@@H](O)[C@H](O)[C@H](OC(=O)\C=C\c1ccc(O)c(O)c1)C2
 Fluometuron	O=C(Nc1cc(ccc1)C(F)(F)F)N(C)C
 Atraric acid	Cc1cc(c(c(c1C(=O)OC)O)C)O
 Ombrabulin	COC1=C(C=C(C=C1)/C=C\C2=CC(=C(C(=C2)OC)OC)OC)NC(=O)[C@H](CO)N
@@ -15950,7 +15949,7 @@ Merotocin	CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSCCCC(=O)N[C@H](
 5F-SDB-006	FCCCCCN1C=C(C(NCC2=CC=CC=C2)=O)C3=C1C=CC=C3
 PX-3	NC(=O)[C@H](Cc1ccccc1)NC(=O)c2nn(CC3CCCCC3)c4ccccc24
 Harpagoside	C[C@@]1(C[C@H]([C@]2([C@@H]1[C@@H](OC=C2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)OC(=O)/C=C/c4ccccc4
-HDEP-28	CCOC(=O)C(C1CCCCN1)c2ccc3ccccc3c2
+Ethylnaphthidate	CCOC(=O)C(C1CCCCN1)c2ccc3ccccc3c2
 25B-NBOH	BrC2=CC(=C(CCNCC1=C(C=CC=C1)O)C=C2OC)OC
 SDB-005	CCCCCN1N=C(C(=O)OC2=CC=CC3=C2C=CC=C3)C2=C1C=CC=C2
 4-Methylcathinone	CC1=CC=C(C=C1)C(=O)C(C)N
@@ -16061,7 +16060,7 @@ Perfluorotoluene	FC1=C(F)C(F)=C(C(F)=C1F)C(F)(F)F
 13-Hydroxyoctadecadienoic acid	CCCCCC(/C=C/C=C/CCCCCCCC(=O)O)O
 13-Hydroxyoctadecadienoic acid	CCCCC[C@H](/C=C/C=C\CCCCCCCC(=O)O)O
 2,2,3,3-Tetramethylsuccinic acid	CC(C)(C(=O)O)C(C)(C)C(=O)O
-4'-Methoxy-α-pyrrolidinopentiophenone	COC1=CC=C(C(C(CCC)N2CCCC2)=O)C=C1.Cl
+O-2417	COC1=CC=C(C(C(CCC)N2CCCC2)=O)C=C1.Cl
 5-Formyluracil	O=CC1=CNC(=O)NC1=O
 5-Hydroxyhydantoin	OC1NC(=O)NC1=O
 5,6-Dihydroxycytosine	c1(c([nH]c(=O)[nH]c1=O)N)O
@@ -16232,7 +16231,7 @@ Belladonnine	CN1C2CCC1CC(C2)OC(=O)[C@H]3CC[C@@](C4=CC=CC=C34)(C5=CC=CC=C5)C(=O)O
 Bis(diphenylphosphinoethyl)phenylphosphine	C1=CC=C(C=C1)P(CCP(C2=CC=CC=C2)C3=CC=CC=C3)CCP(C4=CC=CC=C4)C5=CC=CC=C5
 Titanium butoxide	CCCC[O-].CCCC[O-].CCCC[O-].CCCC[O-].[Ti+4]
 4'-Fluoro-α-pyrrolidinooctanophenone	FC1=CC=C(C=C1)C(C(CCCCCC)N2CCCC2)=O
-4'-Fluoro-α-pyrrolidinopentiophenone	FC1=CC=C(C=C1)C(C(CCC)N2CCCC2)=O
+O-2370	FC1=CC=C(C=C1)C(C(CCC)N2CCCC2)=O
 1,5-Methano(10)annulene	c1cc2cccccc(c1)C2
 Finerenone	NC(=O)C1=C(C)Nc2c(C)cnc(OCC)c2[C@@H]1c3ccc(C#N)cc3OC
 DPHP	CCCCCC(CCC)COC(=O)c1ccccc1C(=O)OCC(CCC)CCCCC
@@ -17508,6 +17507,7 @@ Oxprenoate potassium	CCC[C@@H]1CC2=CC(=O)CC[C@@]2([C@@H]3[C@@H]1[C@@H]4CC[C@]([C
 Prorenoate potassium	C[C@]12CCC(=O)C=C1[C@@H]3C[C@@H]3[C@@H]4[C@@H]2CC[C@]5([C@H]4CC[C@]5(CCC(=O)[O-])O)C.[K+]
 Prorenoic acid	O([H])[C@](CCC(=O)[O-])1CC[C@@]([H])2[C@]1(C)CC[C@@]([H])1[C@](C)3CCC(C=C3[C@@]([H])3C[C@]3([H])[C@@]21[H])=O
 2,3,4-Pentanetrione	CC(=O)C(=O)C(=O)C
+Guanylate cyclase activator 2B	C[C@H]1C(=O)N[C@H]2CSSC[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@@H](CSSC[C@H](NC(=O)CNC(=O)[C@@H](NC2=O)[C@@H](C)O)C(=O)N[C@@H](CC(C)C)C(=O)O)C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)C(C)C)CC(=O)N)C(C)C)CC(C)C)CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)N)N
 Sulfanitran	CC(=O)NC1=CC=C(C=C1)S(=O)(=O)NC2=CC=C(C=C2)[N+](=O)[O-]
 Terephtyl	Cc1cc(C)nc(NS(=O)(=O)c2ccc(/N=C/c3ccc(/C=N/c4ccc(S(=O)(=O)Nc5nc(C)cc(C)n5)cc4)cc3)cc2)n1
 Diethyl phosphite	CCOP(OCC)=O
@@ -25318,3 +25318,5 @@ Kisspeptin-10	CC(C)C[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC1=CC=CC=C1)C(=
 Putreanine	O=C(O)CCNCCCCN
 Beta-Lactotensin	CC[C@H](C)[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC(C)C)C(=O)O)NC(=O)[C@H](CC1=CN=CN1)N
 GB-115	C1=CC=C(C=C1)CCCCCC(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N
+3-Aminomethylchroman	C1C(COC2=CC=CC=C21)CN
+SFRNGV-NH2	O=C(N[C@@H](CCCNC(N)=N)C(=O)N[C@@H](CC(=O)N)C(=O)NCC(=O)N[C@H](C(=O)N)C(C)C)[C@@H](NC(=O)[C@@H](N)CO)Cc1ccccc1
