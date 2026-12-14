@@ -16119,7 +16119,7 @@ Fludioxonil	c1cc(c2c(c1)OC(O2)(F)F)c3c[nH]cc3C#N
 Sodium triethylborohydride	[B-](CC)(CC)CC.[Na+]
 Perfluorocyclohexane	C1(C(C(C(C(C1(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
 14-Methoxydihydromorphinone	CO[C@]12CCC(=O)[C@@H]3OC4=C5C(C[C@H]1N(C)CC[C@@]235)=CC=C4O
-4-Chloromethcathinone	ClC1=CC=C(C(C(C)NC)=O)C=C1
+Clephedrone	ClC1=CC=C(C(C(C)NC)=O)C=C1
 Vanadium phosphates	[O-]P(=O)([O-])[O-].O=[V+3]
 Vanadium phosphates	O.O.[O-]P(=O)([O-])[O-].O=[V+3]
 Darolutamide	C[C@@H](Cn1ccc(n1)c2ccc(c(c2)Cl)C#N)NC(=O)c3cc([nH]n3)C(C)O
@@ -18641,7 +18641,7 @@ Anthrol	C1=CC=C2C=C3C(=CC2=C1)C=C(C(=C3O)O)O
 2-Methylanthraquinone	Cc1ccc2c(c1)C(=O)c3ccccc3C2=O
 Diethylsuccinoylsuccinate	CCOC(=O)C1=C(CC(=C(C1)O)C(=O)OCC)O
 Acedianthrone	C1=CC=C2C(=C1)C3=C4C5=C6C(=CC=C5)C(=O)C7=CC=CC=C7C6=C4C8=C3C(=CC=C8)C2=O
-3-Chloromethcathinone	CC(NC)C(C1=CC=CC(Cl)=C1)=O
+Clophedrone	CC(NC)C(C1=CC=CC(Cl)=C1)=O
 Ribose	C([C@H]([C@H]([C@H](C=O)O)O)O)O
 Cyclopentadienyltungsten tricarbonyl dimer	[C-]#[O+].[C-]#[O+].[C-]#[O+].[C-]#[O+].[C-]#[O+].[C-]#[O+].[CH]1[CH][CH][CH][CH]1.[CH]1[CH][CH][CH][CH]1.[W].[W]
 CE-123	O=S(Cc1cncs1)C(c2ccccc2)c3ccccc3
@@ -18724,7 +18724,7 @@ IBF5MAP	CNC(Cc1ccc2c(c1)COC2)C
 Lotilaner	Cc1cc(C2=NO[C@@](c3cc(Cl)c(Cl)c(Cl)c3)(C(F)(F)F)C2)sc1C(=O)NCC(=O)NCC(F)(F)F
 2-Oxo-PCE	CCNC1(CCCCC1=O)C2=CC=CC=C2
 1-Bromododecane	CCCCCCCCCCCCBr
-3-Chloromethamphetamine	CNC(Cc1cccc(c1)Cl)C
+MCMA (drug)	CNC(Cc1cccc(c1)Cl)C
 4-EA-NBOMe	CCC1=CC=C(C=C1)CC(C)NCC2=CC=CC=C2OC
 4-Ethylamphetamine	CCC1=CC=C(C=C1)CC(C)N
 Nickel bis(stilbenedithiolate)	C1=CC=C(C=C1)/C(=C(/[S-])\C2=CC=CC=C2)/[S-].C1=CC=C(C=C1)/C(=C(/[S-])\C2=CC=CC=C2)/[S-].[Ni]
@@ -25301,7 +25301,7 @@ Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].
 Potassium nitrilotrisulfonate	N(S(=O)(=O)[O-])(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+].[K+].O.O
 5-Amino-6-chlorochroman-8-carboxylic acid	C1CC2=C(C(=CC(=C2N)Cl)C(=O)O)OC1
 Tetrapentylammonium	CCCCC[N+](CCCCC)(CCCCC)CCCCC
-2-Chloromethcathinone	CC(C(=O)C1=CC=CC=C1Cl)NC
+Ortho-Chloromethcathinone	CC(C(=O)C1=CC=CC=C1Cl)NC
 Apocodeine	CN1CCC2=C3C1CC4=C(C3=CC=C2)C(=C(C=C4)OC)O
 YNT-707	CN([C@@H]1CC[C@]2([C@H]3CC4=C5[C@]2(C1OC5=C(C=C4)OC)CCN3S(=O)(=O)C6=CC=CC=C6)O)C(=O)/C=C/C7=COC=C7
 Ammonium zirconium carbonate	C(=O)([O-])[O-].C(=O)([O-])[O-].[NH4+].[NH4+].[OH-].[OH-].[Zr+4]
@@ -25322,4 +25322,7 @@ GB-115	C1=CC=C(C=C1)CCCCCC(=O)NCC(=O)N[C@@H](CC2=CNC3=CC=CC=C32)C(=O)N
 3-Aminomethylchroman	C1C(COC2=CC=CC=C21)CN
 SFRNGV-NH2	O=C(N[C@@H](CCCNC(N)=N)C(=O)N[C@@H](CC(=O)N)C(=O)NCC(=O)N[C@H](C(=O)N)C(C)C)[C@@H](NC(=O)[C@@H](N)CO)Cc1ccccc1
 Octacaine	CCN(CC)C(C)CC(=O)NC1=CC=CC=C1
+Piperitol	COC1=C(C=CC(=C1)[C@@H]2[C@H]3CO[C@@H]([C@H]3CO2)C4=CC5=C(C=C4)OCO5)O
 ADNF-9	CC[C@H](C)[C@@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](C)C(=O)O)NC(=O)[C@H](CO)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CO)N
+Salacinol	C1[C@H]([C@@H]([C@H]([S+]1C[C@H]([C@H](CO)OS(=O)(=O)[O-])O)CO)O)O
+Colivelin	CC[C@H](C)[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CO)NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@@H]2CCCN2C(=O)[C@H](C)NC(=O)[C@@H]3CCCN3C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](CO)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CO)N
