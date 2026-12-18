@@ -1789,7 +1789,7 @@ Salicylaldoxime	Oc1ccccc1/C=N\O
 2,3,4-Trimethoxyamphetamine	CC(CC1=C(C(=C(C=C1)OC)OC)OC)N
 2,3,6-Trimethoxyamphetamine	CC(CC1=C(C=CC(=C1OC)OC)OC)N
 2,4,6-Trimethoxyamphetamine	CC(CC1=C(C=C(C=C1OC)OC)OC)N
-3,4,5-Trimethoxyamphetamine	CC(CC1=CC(=C(C(=C1)OC)OC)OC)N
+Alpha-Methylmescaline	CC(CC1=CC(=C(C(=C1)OC)OC)OC)N
 Xylulose	C([C@@H]([C@H](C(=O)CO)O)O)O
 2,3,5-Trimethoxyamphetamine	CC(CC1=C(C(=CC(=C1)OC)OC)OC)N
 Ribulose	C([C@H]([C@H](C(=O)CO)O)O)O
@@ -14748,7 +14748,7 @@ CI-966	C1CN(CC(=C1)C(=O)O)CCOC(C2=CC=C(C=C2)C(F)(F)F)C3=CC=C(C=C3)C(F)(F)F
 NNC-711	C1CN(CC(=C1)C(=O)O)CCON=C(C2=CC=CC=C2)C3=CC=CC=C3
 SKF-89976A	C1CC(CN(C1)CCC=C(C2=CC=CC=C2)C3=CC=CC=C3)C(=O)O
 Iron tetraboride	[B].[B].[B].[B].[Fe]
-Βk-2C-B	COC1=CC(C(=O)CN)=C(OC)C=C1Br
+Bk-2C-B	COC1=CC(C(=O)CN)=C(OC)C=C1Br
 Lichesterol	C[C@H](/C=C/[C@H](C)C(C)C)[C@H]1CC[C@@H]2[C@@]1(CCC3=C2CC=C4[C@@]3(CC[C@@H](C4)O)C)C
 Fecosterol	C[C@H](CCC(=C)C(C)C)[C@H]1CC[C@@H]2[C@@]1(CCC3=C2CC[C@@H]4[C@@]3(CC[C@@H](C4)O)C)C
 Fungisterol	CC(C)[C@@H](C)CC[C@@H](C)[C@H]1CC[C@H]2C3=CC[C@H]4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
@@ -16476,7 +16476,7 @@ Niraparib	c1cc2cn(nc2c(c1)C(=O)N)c3ccc(cc3)[C@@H]4CCCNC4
 Biliatresone	O=C(C(C1=C(O)C=CC=C1)=C)C2=C(OC)C3=C(OCO3)C=C2OC
 Coibamide A	CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)N([C@H](C(=O)O[C@@H]([C@@H](C(=O)N([C@H](C(=O)N1C)COC)C)N(C)C(=O)[C@H](CC(C)C)N(C)C(=O)[C@H](COC)N(C)C(=O)[C@H](C(C)C)OC(=O)[C@H](C(C)C)N(C)C)C)C)C)CC2=CC=C(C=C2)OC)CC(C)C)C)C
 Calcium fructoborate	[Ca++].OC[C@H]1O[C@@]2(CO)O[B-]3(O[C@H]2[C@@H]1O)O[C@H]1[C@H](O)[C@@H](CO)O[C@@]1(CO)O3.OC[C@H]1O[C@@]2(CO)O[B-]3(O[C@H]2[C@@H]1O)O[C@H]1[C@H](O)[C@@H](CO)O[C@@]1(CO)O3
-ORTHO-MDMA	CC(CC1=C2C(=CC=C1)OCO2)NC
+Ortho-MDMA	CC(CC1=C2C(=CC=C1)OCO2)NC
 Semaglutide	CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CCCCNC(=O)COCCOCCNC(=O)COCCOCCNC(=O)CC[C@H](NC(=O)CCCCCCCCCCCCCCCCC(=O)O)C(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(N)=O)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)[C@@H](NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)C(C)(C)NC(=O)[C@@H](N)Cc1c[nH]cn1)[C@@H](C)O)[C@@H](C)O)C(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)N[C@@H](CC(C)C)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)N[C@@H](CCCNC(=N)N)C(=O)NCC(=O)O)C(C)C
 PR-104	CS(=O)(=O)OCCN(CCBr)c1c(cc(cc1[N+](=O)[O-])[N+](=O)[O-])C(=O)NCCOP(=O)(O)O
 Copper(I) selenide	[Cu].[Cu].[Se]
@@ -23794,7 +23794,7 @@ PD-0299685	CCC[C@@H](C)C[C@@H](CC(=O)O)CN
 THPO (drug)	C1CNCC2=C1ONC2=O
 Mercury(II) perchlorate	[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Hg+2]
 2C-Se-TFM	NCCc1cc(OC)c(cc1OC)[Se]C(F)(F)F
-BGB-16673	CC1=C(C=CC(=C1)C2=C3C=C(NC3=NC=N2)C4=CN=C(C=C4)N5CCN(CC5)CC6CCN(CC6)C7=CC=C(C=C7)C8CCC(=O)NC8=O)[C@@H](C)NC(=O)C9=NC(=NO9)C(C)(C)C
+Tacabrutideg	CC1=C(C=CC(=C1)C2=C3C=C(NC3=NC=N2)C4=CN=C(C=C4)N5CCN(CC5)CC6CCN(CC6)C7=CC=C(C=C7)C8CCC(=O)NC8=O)[C@@H](C)NC(=O)C9=NC(=NO9)C(C)(C)C
 Zelebrudomide	C1CCN(CC1)C2=CN=C(C(=N2)NC3=CC=C(C=C3)C4CCN(CC4)C[C@@H]5CCN(C5)C6=CC7=C(C=C6)C(=O)N(C7=O)C8CCC(=O)NC8=O)C(=O)N
 Bexobrutideg	CN1CCN(C1=O)[C@@H]2CCCN(C2)C3=CN=C(C(=N3)NC4=CC=C(C=C4)C5CCN(CC5)CC6CCN(CC6)C7=CN=C(C=C7)C(=O)N[C@H]8CCC(=O)NC8=O)C(=O)N
 Uranyl iodide	O=[U](I)(I)=O
@@ -24969,7 +24969,7 @@ N-Palmitoyl serinol	CCCCCCCCCCCCCCCC(=O)NC(CO)CO
 Acetiamine	CC1=NC=C(C(=N1)N)CN(C=O)/C(=C(/CCOC(=O)C)\SC(=O)C)/C
 12-Methacryloyloxydodecylpyridinium bromide	C=C(C)C(=O)OCCCCCCCCCCCC[n+]1ccccc1.[Br-]
 N,N,N-Trimethyl-DOB	CC(CC1=CC(=C(C=C1OC)Br)OC)[N+](C)(C)C
-Β-MeO-DOB	CC(C(C1=CC(=C(C=C1OC)Br)OC)OC)N
+3C-BOB	CC(C(C1=CC(=C(C=C1OC)Br)OC)OC)N
 Ephedroxane	C[C@H]1[C@H](OC(=O)N1C)C2=CC=CC=C2
 Trifludimoxazin	CN1C(=O)N(C(=O)N(C1=S)C)C2=CC3=C(C=C2F)OC(C(=O)N3CC#C)(F)F
 PPQ (drug)	C1=CC=C(C=C1)C2=NC3=CC=CC=C3C(=O)N2C4=CC=CC=C4
@@ -25257,7 +25257,7 @@ Cyclopropyl methoxycarbonyl metomidate	C[C@H](C1=CC=CC=C1)N2C=NC=C2C(=O)OC3(CC3)
 Lipoic acid trisulfide	OC(=O)CCCCC1CCSSS1
 2,5-Dimethylamphetamine	CC1=CC(=C(C=C1)C)CC(C)N
 2-Methylmethamphetamine	CC1=CC=CC=C1CC(C)NC
-Βk-DOB	CC(C(=O)C1=CC(=C(C=C1OC)Br)OC)N
+4-Bromo-2,5-dimethoxycathinone	CC(C(=O)C1=CC(=C(C=C1OC)Br)OC)N
 Murinotoxin-1	N[C@@]([H])(CCCCN)C(=O)NCC(=O)N[C@@]([H])(CS3)C(=O)N[C@@]([H])([C@]([H])(CC)C)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(CCC(=O)O)C(=O)NCC(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(CC(=CN2)C1=C2C=CC=C1)C(=O)N[C@@]([H])(CS4)C(=O)N1[C@@]([H])(CCC1)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])([C@]([H])(O)C)C(=O)N[C@@]([H])(C)C(=O)N1[C@@]([H])(CCC1)C(=O)N[C@@]([H])(CS5)C(=O)N[C@@]([H])(CS3)C(=O)N[C@@]([H])(CCCNC(=N)N)C(=O)N1[C@@]([H])(CCC1)C(=O)N[C@@]([H])(CC(C)C)C(=O)N[C@@]([H])(CCC(=O)N)C(=O)N[C@@]([H])(CS5)C(=O)N[C@@]([H])(CCCCN)C(=O)NCC(=O)N1[C@@]([H])(CCC1)C(=O)N[C@@]([H])(CO)C(=O)N1[C@@]([H])(CCC1)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(CCC(=O)N)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(CS4)C(=O)N[C@@]([H])([C@]([H])(O)C)C(=O)N[C@@]([H])(CCCCN)C(=O)N[C@@]([H])(C(C)C)C(=O)O
 Α-Chloromethylmescaline	COC1=CC(=CC(=C1OC)OC)CC(CCl)N
 FGL-S	OC(=O)[C@H](C)NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)CNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)C(C)C)CCC(O)=O)CC(=O)N)CCC(=O)N)CCC(=O)N)CO)CCCCN
@@ -25332,3 +25332,4 @@ Colivelin	CC[C@H](C)[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C
 Norucholic acid	C[C@H](CC(O)=O)[C@H]1CC[C@H]2[C@@H]3[C@@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
 Zelicapavir	C1COCCN1C2=C(N=CC(=C2)C(F)(F)F)C3=NN=C(O3)N[C@@H]4C(=O)NC5=CC=CC=C5C(=N4)C6=CC=CC=C6
 MPN-12-NH2	N=C(N)NCCC[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)Cc1ccc(O)cc1)Cc1ccccc1)CC(N)=O)Cc1ccccc1)CCCCN)CC(C)C)Cc1ccccc1)C(=O)N1Cc2ccccc2C[C@@H]1C(N)=O
+Xen2174	O=C1N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CSSC[C@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H]2NC(=O)CC2)C(C)C)C(=O)N[C@H]2CSSC[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)CNC2=O)Cc2ccc(O)cc2)CC(C)C)C(=O)N[C@H]1Cc1[NH]cnc1)C(=O)N
