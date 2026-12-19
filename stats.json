@@ -4277,5 +4277,6 @@
 {"date":"2026-12-15T03:46:26.750Z","molecules":25330,"errors":37,"nogood":30,"notfound":2390,"dup":525},
 {"date":"2026-12-16T03:40:18.613Z","molecules":25332,"errors":37,"nogood":30,"notfound":2390,"dup":525},
 {"date":"2026-12-17T03:39:32.854Z","molecules":25334,"errors":37,"nogood":30,"notfound":2390,"dup":525},
-{"date":"2026-12-18T03:40:13.909Z","molecules":25335,"errors":37,"nogood":30,"notfound":2390,"dup":525}
+{"date":"2026-12-18T03:40:13.909Z","molecules":25335,"errors":37,"nogood":30,"notfound":2390,"dup":525},
+{"date":"2026-12-19T03:40:18.725Z","molecules":25348,"errors":27,"nogood":20,"notfound":2390,"dup":525}
 ]
