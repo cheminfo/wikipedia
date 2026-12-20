@@ -5692,7 +5692,7 @@ Prolinol	C1C[C@H](NC1)CO
 Isonicotinamide	c1cnccc1C(=O)N
 Phenyl salicylate	O=C(Oc2ccccc2)c1c(O)cccc1
 Decabromodiphenyl ether	Brc2c(Oc1c(Br)c(Br)c(Br)c(Br)c1Br)c(Br)c(Br)c(Br)c2Br
-Methylenedioxypyrovalerone	O=C(C(CCC)N1CCCC1)C2=CC=C3C(OCO3)=C2
+MDPV	O=C(C(CCC)N1CCCC1)C2=CC=C3C(OCO3)=C2
 Pyrovalerone	O=C(C(CCC)N1CCCC1)C2=CC=C(C)C=C2
 Α-Pyrrolidinopropiophenone	O=C(C(C)N1CCCC1)C2=CC=CC=C2
 Para-Methoxyphenylpiperazine	C1=CC(=CC=C1N2CCNCC2)OC
@@ -5997,7 +5997,7 @@ Beryllium chloride	Cl[Be-2](Cl)([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[
 Cediranib	COc4cc3c(Oc2ccc1[nH]c(C)cc1c2F)ncnc3cc4OCCCN5CCCC5
 Thiobarbituric acid	O=C(NC(N1)=S)CC1=O
 Uranium nitrides	N#[U]#N
-Uranium nitrides	N#[U]=N([U]#N)
+Uranium nitrides	N#[U]=N[U]#N
 Isoindole	c1cccc2c1c[nH]c2
 Fluoxetine	CNCCC(c1ccccc1)Oc2ccc(cc2)C(F)(F)F
 5-Methoxytryptamine	O(c1cc2c(cc1)[nH]cc2CCN)C
@@ -13465,6 +13465,7 @@ Bicornin	c1c(cc(c(c1O)O)O)C(=O)O[C@@H]2[C@H]3[C@@H](COC(=O)c4cc(c(c(c4Oc5c(cc6c(
 Uranium trifluoride	F[U](F)F
 Uranium pentachloride	[Cl-].[Cl-].[Cl-].[Cl-].[Cl-].[U+5]
 Uranium(III) iodide	[I-].[I-].[I-].[U+3]
+Astatine bromide	[At]Br
 Uranium(IV) iodide	I[U](I)(I)I
 Magnesium polonide	[Mg].[Po]
 4-Ethylmethcathinone	C(C(C)NC)(=O)C1=CC=C(C=C1)CC
@@ -13616,6 +13617,7 @@ Methylmercuric dicyanamide	C[Hg]N=C(N)NC#N
 Metolcarb	O=C(Oc1cc(ccc1)C)NC
 Olcegepant	C1CN(CCC1N2CC3=CC=CC=C3NC2=O)C(=O)N[C@H](CC4=CC(=C(C(=C4)Br)O)Br)C(=O)N[C@@H](CCCCN)C(=O)N5CCN(CC5)C6=CC=NC=C6
 Malvidin glucoside-ethyl-catechin	CC(c1c2[o+]c(c(cc2c(O)cc1O)O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)-c1cc(OC)c(O)c(c1)OC)c1c2OC(C(O)Cc2c(O)cc1O)c1cc(O)c(O)cc1
+Tetrakis(pyridine)silver(II) peroxydisulfate	[Ag+2].[O-]S(=O)(=O)OOS([O-])(=O)=O.n1ccccc1.n1ccccc1.n1ccccc1.n1ccccc1
 Zofenoprilat	C[C@H](CS)C(=O)N1C[C@H](C[C@H]1C(O)=O)SC1=CC=CC=C1
 Rhenium(VII) sulfide	S=[Re](=S)(=S)S[Re](=S)(=S)=S
 Paramenthane hydroperoxide	CC1CCC(C(C1)OO)C(C)C
@@ -14526,6 +14528,7 @@ Acetylfentanyl	CC(N(C1=CC=CC=C1)C2CCN(CCC3=CC=CC=C3)CC2)=O
 Neokadsuranin	C[C@@H]1[C@@H]([C@H]2C3=CC(=C(C(=C3C4=C(C5=C(C=C4[C@@H]1O2)OCO5)OC)OC)OC)OC)C
 Gomisin A	C[C@H]1CC2=CC3=C(C(=C2C4=C(C(=C(C=C4C[C@]1(C)O)OC)OC)OC)OC)OCO3
 Interiotherin	C[C@H]1CC2=CC3=C(C(=C2C4=C(C5=C(C=C4[C@@H]([C@H]1C)OC(=O)C6=CC=CC=C6)OCO5)OC)OC)OCO3
+Interiotherin	C/C=C(/C)\C(=O)O[C@H]1C2=CC3=C(C(=C2C4=C(C5=C(C=C4C[C@@H]([C@]1(C)O)C)OCO5)OC)OC)OCO3
 Interiotherin	C/C=C(/C)\C(=O)O[C@@H]1[C@H]([C@H]([C@H](C2=CC3=C(C(=C2C4=C(C(=C(C=C14)OC)OC)OC)OC)OCO3)OC(=O)C)C)C
 Interiotherin	C/C=C(/C)\C(=O)O[C@@H]1[C@@H]([C@@H](/C=C\2/C=C(C(=O)C(=O)[C@@]23COC4=C3C1=CC5=C4OCO5)OC)C)C
 Steganacin	CC(=O)O[C@H]1[C@@H]2COC(=O)[C@H]2CC3=CC(=C(C(=C3C4=CC5=C(C=C14)OCO5)OC)OC)OC
@@ -15001,6 +15004,7 @@ Lanperisone	C[C@H](CN1CCCC1)C(=O)C2=CC=C(C=C2)C(F)(F)F
 Silperisone	Fc1ccc(cc1)C[Si](C)(CN2CCCCC2)C
 2-Hydroxy-5-methoxybenzaldehyde	COC1=CC(=C(C=C1)O)C=O
 Dehydrocorybulbine	O(c4cc3c2c(c1ccc(OC)c(OC)c1c[n+]2CCc3cc4O)C)C
+Bismuth oxynitrate	O=[N](=O)[O-].O=[N](=O)[O-].O=[N](=O)[O-].O=[N](=O)[O-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[O-2].[Bi+3].[Bi+3].[Bi+3].[Bi+3].[Bi+3]
 Benoxathian	COC1=C(C(=CC=C1)OC)OCCNCC2CSC3=CC=CC=C3O2
 Domesticine	CN1CCC2=CC(=C(C3=C2[C@@H]1CC4=CC5=C(C=C43)OCO5)O)OC
 Metazosin	CC(C(=O)N1CCN(CC1)C2=NC3=CC(=C(C=C3C(=N2)N)OC)OC)OC
@@ -15715,6 +15719,7 @@ Cyanoform	C(#N)C(C#N)C#N
 Potassium tetrafluoroborate	[B-](F)(F)(F)F.[K+]
 Finafloxacin	O=C(O)C1=CN(C2CC2)c3c(C1=O)cc(F)c(c3C#N)N4C[C@H]5[C@H](C4)NCCO5
 Netupitant	Cc1ccccc1c2cc(ncc2N(C)C(=O)C(C)(C)c3cc(cc(c3)C(F)(F)F)C(F)(F)F)N4CCN(CC4)C
+Pentacyanocyclopentadiene	N#CC1C(=C(C(=C1C#N)C#N)C#N)C#N
 17α-Estradiol	Oc1ccc2[C@H]3CC[C@]4(C)[C@@]5(CC[C@H]4[C@@H]3CCc2c1).O5
 Tropoflavin	c1ccc(cc1)c2cc(=O)c3ccc(c(c3o2)O)O
 1,2-Bis(dicyclohexylphosphino)ethane	C1CCC(CC1)P(CCP(C2CCCCC2)C3CCCCC3)C4CCCCC4
@@ -18839,6 +18844,7 @@ Brequinar	CC1=C(C2=C(C=CC(=C2)F)N=C1C3=CC=C(C=C3)C4=CC=CC=C4F)C(=O)O
 Octasulfur monoxide	O=S1SSSSSSS1
 Mozenavir	C1=CC=C(C=C1)C[C@@H]2[C@@H]([C@H]([C@H](N(C(=O)N2CC3=CC(=CC=C3)N)CC4=CC(=CC=C4)N)CC5=CC=CC=C5)O)O
 Lobucavir	C1[C@@H]([C@H]([C@@H]1N2C=NC3=C2N=C(NC3=O)N)CO)CO
+Corbomycin	CC(=O)N[C@@H](C1=CC=C(C=C1)O)C(=O)N[C@H]2C3=CC(=CC(=C3)OC4=C(C=CC(=C4)[C@@H]5C(=O)N[C@@H]6C7=CC(=C(C(=C7)OC8=CC=C(C[C@H]9C(=O)N[C@@H](C1=C(C(=CC(=C1)O)O)C1=C(C=CC(=C1)C[C@H](C(=O)N9)NC6=O)O)C(=O)N[C@@H](C1=CC(=CC(=C1)O)O)C(=O)O)C=C8)O)C1=CC3=C(C=C1)C(=CN3)C[C@H](C(=O)N5)NC2=O)O)O
 Apoptozole	COC1=CC=C(C=C1)C2=C(N(C(=N2)C3=CC(=CC(=C3)C(F)(F)F)C(F)(F)F)CC4=CC=C(C=C4)C(=O)N)C5=CC=C(C=C5)OC
 Pyrazofurin	C([C@@H]1[C@H]([C@H]([C@@H](O1)C2=NNC(=C2O)C(=O)N)O)O)O
 Dapagliflozin/metformin	CCOC1=CC=C(C=C1)CC2=C(C=CC(=C2)C3C(C(C(C(O3)CO)O)O)O)Cl.CN(C)C(=N)N=C(N)N.Cl
@@ -22137,6 +22143,7 @@ Iodine sulfate	[I+3].[I+3].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-]
 Glovadalen	C[C@H]1C2=C(C[C@@H](N1C(=O)CC3=C(C=CC4=C3C(=NN4C)Cl)Cl)CO)C(=CC=C2)C(C)(C)O
 PRX-14040	C1CC(C1)(C2=CC(=C(C=C2)Cl)Cl)C(C[NH+]3CC4CC3CO4)O.[Cl-]
 MRZ-9547	C1[C@@H](CN(C1=O)CC(=O)N)C2=CC=CC=C2
+Tetrachloroiodic acid	[H+].[Cl-][I+3]([Cl-])([Cl-])[Cl-]
 Isoproturon	N(C(N(C)C)=O)C1=CC=C(C(C)C)C=C1
 Chaulmoogric acid	C(CCCCCCCCCCCC(O)=O)[C@H]1CCC=C1
 Chlodantane	C1C2CC3CC1CC(C2)C3NC(=O)C4=CC=C(C=C4)Cl
@@ -22279,6 +22286,7 @@ MS1 (drug)	COC1=C(C=C(C=C1)NC(=O)CN(CC2=CC=CC=C2)S(=O)(=O)C3=CC=C(C=C3)Br)Cl
 Afabicin	CC1=C(OC2=CC=CC=C12)CN(C)C(=O)/C=C/C3=CC4=C(N=C3)N(C(=O)CC4)COP(=O)(O)O
 Pseudouridimycin	C1=C(C(=O)NC(=O)N1)[C@H]2[C@@H]([C@@H]([C@H](O2)CNC(=O)[C@H](CCC(=O)N)N(C(=O)CN=C(N)N)O)O)O
 SPR741	C[C@H]([C@H]1C(=O)NCC[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N1)CCN)CCN)CC(C)C)CC2=CC=CC=C2)CCN)NC(=O)[C@@H](CO)NC(=O)[C@H]([C@@H](C)O)NC(=O)C)O
+Ganfeborole	B1(C2=C(C=CC(=C2[C@H](O1)CN)Cl)OCCO)O
 Ammonium hexacyanoferrate(II)	[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[C-]#N.[NH4+].[NH4+].[NH4+].[NH4+].[Fe+2]
 LPC-233	C[C@]([C@@H](C(=O)NO)NC(=O)C1=CC=C(C=C1)C#CC#CC2CC2)(C(F)F)O
 TP0586532	C[C@@H](C1=NC=CN1CC2=NOC(=C2)C3=CC=C(C=C3)C#CC4[C@H]5[C@@H]4CN(C5)CCCC(=O)O)O
@@ -23212,6 +23220,7 @@ Pseudovitamin B12	N#[C-][Co+3]1234[N]5=CN(C=6C(=NC=NC65)N)C7OC(CO)C(OP(=O)([O-])
 Lithium phosphate	[Li+].[Li+].[Li+].[O-]P([O-])([O-])=O
 Demethylzeylasteral	C[C@]12CC[C@@](C[C@H]1[C@@]3(CC[C@]4(C5=CC(=C(C(=C5C(=O)C=C4[C@]3(CC2)C)C=O)O)O)C)C)(C)C(=O)O
 4-O-Desmethylmescaline	COC1=CC(=CC(=C1O)OC)CCN
+4,4′-Methylenebis(N,N-diglycidylaniline)	C1C(O1)CN(CC2CO2)C3=CC=C(C=C3)CC4=CC=C(C=C4)N(CC5CO5)CC6CO6
 1,2,3,4-Tetraphenylbutadiene	C1=CC=C(C=C1)/C=C(/C(=C/C2=CC=CC=C2)/C3=CC=CC=C3)\C4=CC=CC=C4
 Taxoleic acid	CCCCCCCC/C=C\CC/C=C\CCCC(=O)O
 TAS2R14 agonist 28.1	CC1=CC(=NC(=N1)NC2=CC=CC=C2C3=NNN=N3)C(F)(F)F
@@ -23483,6 +23492,7 @@ Praseodymium oxychloride	[Cl-].[O-2].[Pr+3]
 AH-7614	CC1=CC=C(C=C1)S(=O)(=O)NC2C3=CC=CC=C3OC4=CC=CC=C24
 Praseodymium oxyfluoride	[F-].[O-2].[Pr+3]
 Samarium oxychloride	[Cl-].[O-2].[Sm+3]
+Lanthanum oxychloride	[Cl-].[La+3].[O-2]
 Neodymium oxychloride	[Nd+3].[O-2].[Cl-]
 Neodymium oxyfluoride	[F-].[O-2].[Nd+3]
 2-Methoxy-3,5-dimethylpyrazine	CC1=CN=C(C(=N1)C)OC
@@ -23538,6 +23548,7 @@ Nickel bis(diethyldithiocarbamate)	CCN(CC)C(=[S+1]1)S[Ni-2]12SC(=[S+]2)N(CC)CC
 Potassium metaphosphate	[O-]P(=O)=O.[K+]
 Lead fluorochloride	[F-].[Cl-].[Pb+2]
 Lead fluorobromide	[Br-].[F-].[Pb+2]
+177 Lu-NNS309	CCCCCC[C@H]1C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N2CCC[C@@H]2C(=O)NCC(=O)NCC(=O)N([C@H](C(=O)N[C@H](C(=O)N1)CC3=CC=C(C=C3)CNC(=O)COCCOCCNC(=O)CN4CCN(CCN(CCN(CC4)CC(=O)O)CC(=O)O)CC(=O)O)CC5=CC=CC=C5)C)CC(=O)O)CCCCNC(=O)N6CCN(CC6)CC(=O)O)CC7=CNC8=CC=CC=C87.[177Lu]
 N-Methyl-DOET	CNC(Cc1cc(OC)c(cc1OC)CC)C
 N-Methyl-2C-B	CNCCC1=CC(=C(C=C1OC)Br)OC
 Carbonylchlorohydrotris(triphenylphosphine)osmium	[H-].[C-]#[O+].C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=CC=CC=C3.C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=CC=CC=C3.C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=CC=CC=C3.[Cl-].[Os+2]
@@ -23747,6 +23758,7 @@ OSS-128167	C1=CC(=CC(=C1)NC(=O)C2=CC=CO2)C(=O)NC3=CC(=C(C=C3)O)C(=O)O
 SIRT6 activator 12q	C1=CC=C(C=C1)C(C2=CC=CC=C2)NC(=O)C3=CC(=NC4=CC=CC=C43)C5=CC6=CC=CC=C6O5
 Kenazepine	C1C(=O)N(C2=C(C=C(C=C2)Cl)C(=N1)C3=CC=CC=C3F)CCNC(=O)CBr
 UBCS385	c1cc(Cl)cc2c1NC(=N2)SC(c1ccccc1)C(=O)NC1=NC=C(S1)S(=O)(=O)c1ccc([N+](=O)[O+])cc1
+Montirelin	C[C@@H]1C(=O)N[C@@H](CS1)C(=O)N[C@@H](CC2=CN=CN2)C(=O)N3CCC[C@H]3C(=O)N
 ADTL-SA1215	CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCCN4CCCC4)I
 2-APQC	CCCCCNC(=O)C1=C(N(C2=NC3=CC=CC=C3N=C12)CC4=CC=C(C=C4)F)N
 Bromodichloroiodomethane	ClC(Cl)(Br)I
@@ -24085,6 +24097,7 @@ Perlatolic acid	CCCCC1=C(C(=CC(=C1)OC)O)C(=O)OC2=CC(=C(C(=C2)O)C(=O)O)CCCCC
 Hydrindane	C1CCC2CCCC2C1
 4-Methylacetophenone	CC1=CC=C(C=C1)C(=O)C
 Methionine sulfone	CS(=O)(=O)CC[C@@H](C(=O)O)N
+Isostrychnine	C1CN2C/C(=C/CO)/[C@@H]3C[C@H]2[C@@]14[C@@H]5C3=CCC(=O)N5C6=CC=CC=C46
 2-Methylserine	CC(CO)(C(=O)O)N
 2-Methylserine	C[C@](CO)(C(=O)O)N
 Methyl heptanoate	CCCCCCC(=O)OC
@@ -24628,6 +24641,7 @@ Clausenamide	CN1C(C(C(C1=O)O)C2=CC=CC=C2)C(C3=CC=CC=C3)O
 R-96544	CN1C[C@@H](C[C@H]1CCOC2=CC=CC=C2CCC3=CC(=CC=C3)OC)O
 SpAMDA	C1CNCC12C3=CC=CC=C3CC4=CC=CC=C24
 ETAR (antiviral)	C#CC1=NN(C=N1)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O
+Oxaluric acid	C(=O)(C(=O)O)NC(=O)N
 Selutaront	CN1CCN2CCC3=C(C2C1)SC=C3
 T-NBOMe	COC1=CC=CC=C1CNCCC2=CNC3=CC=CC=C32
 Trichloromethanesulfonic acid	C(S(=O)(=O)O)(Cl)(Cl)Cl
@@ -24661,6 +24675,7 @@ Lysergic acid butylamide	CCCCNC(=O)[C@H]1CN([C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1)C
 Lysergic acid 2-pentylamide	CCCC(C)NC(=O)[C@H]1CN([C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1)C
 Yttrium triflate	[Y+3].[O-]S(=O)(=O)C(F)(F)F.[O-]S(=O)(=O)C(F)(F)F.[O-]S(=O)(=O)C(F)(F)F
 6-Methyl-5-MeO-DMT	CC1=CC2=C(C=C1OC)C(=CN2)CCN(C)C
+Maleonitrile	C(=C\C#N)\C#N
 Gyrocyanin	O=C1C(O)=C(C(=O)C1C2=CC=C(O)C=C2)C=3C=CC(O)=CC3
 Apadoline	CCCNC(=O)C1=CC2=C(C=C1)SC3=CC=CC=C3N2[C@H](C)CN4CCCC4
 Ethylsodium	C[CH2-].[Na+]
@@ -24965,6 +24980,7 @@ Trans-3-(4-Methoxyphenyl)-N-(pentan-3-yl)acrylamide	CCC(CC)NC(=O)/C=C/C1=CC=C(C=
 Tralkoxydim	CCC(=C1C(=O)CC(CC1=O)C2=C(C=C(C=C2C)C)C)NOCC
 Selenanthrene	C1=CC=C2C(=C1)[Se]C3=CC=CC=C3[Se]2
 BOD-PVP	O=C(C(CCC)N1CCCC1)c1ccc2nonc2c1
+N,N-Dimethyl-2-aminoindane	CN(C)C1CC2=CC=CC=C2C1
 Myristoyl-CoA	CCCCCCCCCCCCCC(=O)SCCNC(=O)CCNC(=O)[C@@H](C(C)(C)COP(=O)(O)OP(=O)(O)OC[C@@H]1[C@H]([C@H]([C@@H](O1)N2C=NC3=C(N=CN=C32)N)O)OP(=O)(O)O)O
 Potassium cuprocyanide	[C-]#N.[C-]#N.[K+].[Cu+]
 Octahydrobenzo(g)quinoline	C1CC2CC3=CC=CC=C3CC2NC1
@@ -25346,3 +25362,6 @@ Zelicapavir	C1COCCN1C2=C(N=CC(=C2)C(F)(F)F)C3=NN=C(O3)N[C@@H]4C(=O)NC5=CC=CC=C5C
 MPN-12-NH2	N=C(N)NCCC[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)Cc1ccc(O)cc1)Cc1ccccc1)CC(N)=O)Cc1ccccc1)CCCCN)CC(C)C)Cc1ccccc1)C(=O)N1Cc2ccccc2C[C@@H]1C(N)=O
 Xen2174	O=C1N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CSSC[C@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H]2NC(=O)CC2)C(C)C)C(=O)N[C@H]2CSSC[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)CNC2=O)Cc2ccc(O)cc2)CC(C)C)C(=O)N[C@H]1Cc1[NH]cnc1)C(=O)N
 Insulin B (22-30)	C[C@H]([C@@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)O)NC(=O)[C@H](CC2=CC=C(C=C2)O)NC(=O)[C@H](CC3=CC=CC=C3)NC(=O)[C@H](CC4=CC=CC=C4)NC(=O)CNC(=O)[C@H](CCCN=C(N)N)N)O
+N-Desmethyldiphenhydramine	CNCCOC(C1=CC=CC=C1)C2=CC=CC=C2
+Saskemycin	O[C@H]1[C@@H](OC)[C@@H](CO)O[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](O[C@H]4[C@@H](OC(N)=O)[C@H](CO)O[C@@H](NC(=N)NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(=O)CCCCCCCCCCNC(N)=NC)=NC)=NC)=NC)=NC)[C@@H]4O)O[C@H](CO)[C@H]3NC(=O)C)O[C@H](CO)[C@@H]2O)[C@@H]1O
+N,N-Didesmethyldiphenhydramine	C1=CC=C(C=C1)C(C2=CC=CC=C2)OCCN
