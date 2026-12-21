@@ -25030,6 +25030,7 @@ UCD0068	O=C(N(CC)CC)C1CN(C)C(C2=C1)CCC3=C2C=CC=C3
 LSD-Quinoline	CCN(C([C@@H](C1)C=C2C3=C4C(C[C@@]2([H])N1C)=CC=NC4=CC=C3)=O)CC
 UCD0830	CN(C)C1CCC2=CC=CC=C2C1
 Thorium(IV) sulfate	[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Th+4]
+Neptunium(IV) iodate	[Np+4].O=[I](=O)[O-].O=[I](=O)[O-].O=[I](=O)[O-].O=[I](=O)[O-]
 Neodymium(III) formate	C(=O)[O-].C(=O)[O-].C(=O)[O-].[Nd+3]
 Thioquinapiperifil	CCN1C2=C(C=C3C(=C2)N=CN=C3NCC4=CC=CC=C4N5CCC(CC5)CO)NC1=S
 Gisadenafil	COCCn1nc2C(=O)NC(=Nc2c1CC)c1cc(cnc1OCC)S(=O)(=O)N1CCN(CC1)CC
@@ -25084,9 +25085,8 @@ Copper(II) selenate	[O-][Se](=O)(=O)[O-].[Cu+2]
 Copper(II) selenate	O.O.O.O.O.O=[Se](=O)([O-])[O-].[Cu+2]
 2-Heptylcyclopentanone	CCCCCCCC1CCCC1=O
 Zinc selenate	[O-][Se](=O)(=O)[O-].[Zn+2]
-Gallium(III) selenate	O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].[Ga+3].[Ga+3]
-Gallium(III) selenate	O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].[Ga+3].[Ga+3]
-Gallium(III) selenate	O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].[Ga+3].[Ga+3]
+Gallium selenate	O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].[Ga+3].[Ga+3]
+Gallium selenate	O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].O=[Se](=O)([O-])[O-].[Ga+3].[Ga+3]
 Lutetium(III) selenate	[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[Lu+3].[Lu+3]
 Lutetium(III) selenate	O.O.O.O.O.O.O.O.[Lu+3].[Lu+3].[O-][Se]([O-])(=O)=O.[O-][Se]([O-])(=O)=O.[O-][Se]([O-])(=O)=O
 Dysprosium(III) selenate	[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[Dy+3].[Dy+3]
@@ -25359,9 +25359,11 @@ Salacinol	C1[C@H]([C@@H]([C@H]([S+]1C[C@H]([C@H](CO)OS(=O)(=O)[O-])O)CO)O)O
 Colivelin	CC[C@H](C)[C@@H](C(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CC(C)C)C(=O)N1CCC[C@H]1C(=O)O)NC(=O)[C@H](CCC(=O)O)NC(=O)CNC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CO)NC(=O)[C@H](C)NC(=O)CNC(=O)[C@H](C)NC(=O)[C@@H]2CCCN2C(=O)[C@H](C)NC(=O)[C@@H]3CCCN3C(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](CO)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C)NC(=O)[C@H](CO)N
 Norucholic acid	C[C@H](CC(O)=O)[C@H]1CC[C@H]2[C@@H]3[C@@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C
 Zelicapavir	C1COCCN1C2=C(N=CC(=C2)C(F)(F)F)C3=NN=C(O3)N[C@@H]4C(=O)NC5=CC=CC=C5C(=N4)C6=CC=CC=C6
+Cis-1,1,1,4,4,4-Hexafluoro-2-butene	C(=C\C(F)(F)F)\C(F)(F)F
 MPN-12-NH2	N=C(N)NCCC[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)Cc1ccc(O)cc1)Cc1ccccc1)CC(N)=O)Cc1ccccc1)CCCCN)CC(C)C)Cc1ccccc1)C(=O)N1Cc2ccccc2C[C@@H]1C(N)=O
 Xen2174	O=C1N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CSSC[C@H](NC(=O)[C@@H](NC(=O)CNC(=O)[C@H]2NC(=O)CC2)C(C)C)C(=O)N[C@H]2CSSC[C@H](NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H](NC(=O)CNC2=O)Cc2ccc(O)cc2)CC(C)C)C(=O)N[C@H]1Cc1[NH]cnc1)C(=O)N
 Insulin B (22-30)	C[C@H]([C@@H](C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](C)C(=O)O)NC(=O)[C@H](CC2=CC=C(C=C2)O)NC(=O)[C@H](CC3=CC=CC=C3)NC(=O)[C@H](CC4=CC=CC=C4)NC(=O)CNC(=O)[C@H](CCCN=C(N)N)N)O
 N-Desmethyldiphenhydramine	CNCCOC(C1=CC=CC=C1)C2=CC=CC=C2
 Saskemycin	O[C@H]1[C@@H](OC)[C@@H](CO)O[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](O[C@H]4[C@@H](OC(N)=O)[C@H](CO)O[C@@H](NC(=N)NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(=O)CCCCCCCCCCNC(N)=NC)=NC)=NC)=NC)=NC)[C@@H]4O)O[C@H](CO)[C@H]3NC(=O)C)O[C@H](CO)[C@@H]2O)[C@@H]1O
 N,N-Didesmethyldiphenhydramine	C1=CC=C(C=C1)C(C2=CC=CC=C2)OCCN
+Complestatin	CN1[C@@H](CC2=CC=C(C=C2)OC3=CC4=CC(=C3O)C5=CC6=C(C=C5)C(=CN6)C[C@H](C(=O)N[C@@H](C(=O)N[C@H]4C(=O)N[C@@H](C1=O)C7=CC(=C(C(=C7)Cl)O)Cl)C8=CC(=C(C(=C8)Cl)O)Cl)NC(=O)C(=O)C9=CC(=C(C(=C9)Cl)O)Cl)C(=O)N[C@H](C1=CC=C(C=C1)O)C(=O)O
