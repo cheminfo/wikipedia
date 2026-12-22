@@ -5996,6 +5996,7 @@ Beryllium chloride	Cl[Be]Cl
 Beryllium chloride	Cl[Be-2](Cl)([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1([Cl+]1)[Cl+][Be-2]1(Cl)Cl
 Cediranib	COc4cc3c(Oc2ccc1[nH]c(C)cc1c2F)ncnc3cc4OCCCN5CCCC5
 Thiobarbituric acid	O=C(NC(N1)=S)CC1=O
+Uranium nitrides	[U]#N
 Uranium nitrides	N#[U]#N
 Uranium nitrides	N#[U]=N[U]#N
 Isoindole	c1cccc2c1c[nH]c2
@@ -21561,6 +21562,7 @@ Zirconium selenate	[Zr+4].[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].O.O.O.O
 Niobium perchlorate	O=Cl(=O)(=O)O[Nb](OCl(=O)(=O)=O)(OCl(=O)(=O)=O)(OCl(=O)(=O)=O)OCl(=O)(=O)=O
 Cerium(III) selenate	[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[Ce+3].[Ce+3]
 Cerium(III) selenate	[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[O-][Se](=O)(=O)[O-].[Ce+3].[Ce+3].O.O.O.O.O
+Denatonium acetate	CC[N+](CC)(CC1=CC=CC=C1)CC(=O)NC2=C(C=CC=C2C)C.CC(=O)[O-]
 S-309309	FC1=C2[C@@]3(CC=4C(C(=O)N3)=C(NC(CS(C)(=O)=O)=O)N(N4)C5=CC=C(C)C=N5)CCOC2=CC(F)=C1
 Vutiglabridin	CCOC1=CC(=C(C=C1)C2CC3=C(C4=C(C=C3)OC(CC4)(C)C)OC2)O
 Dapiglutide	CC[C@H](C)[C@@H](C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CC(=O)O)C(=O)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CC1=CNC=N1)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)[C@H](C)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H](CC4=CC=CC=C4)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(=O)[C@H](C)NC(=O)[C@H](CCC(=O)N)NC(=O)[C@](C)(CCCCNC(=O)CC[C@@H](C(=O)O)NC(=O)CCCCCCCCCCCCCCCCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H]([C@@H](C)CC)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CO)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CC5=CC=CC=C5)NC(=O)[C@H](CO)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](C)NC(=O)[C@H](CC6=CNC=N6)N
@@ -25367,3 +25369,10 @@ N-Desmethyldiphenhydramine	CNCCOC(C1=CC=CC=C1)C2=CC=CC=C2
 Saskemycin	O[C@H]1[C@@H](OC)[C@@H](CO)O[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](O[C@H]4[C@@H](OC(N)=O)[C@H](CO)O[C@@H](NC(=N)NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(=O)CCCCCCCCCCNC(N)=NC)=NC)=NC)=NC)=NC)[C@@H]4O)O[C@H](CO)[C@H]3NC(=O)C)O[C@H](CO)[C@@H]2O)[C@@H]1O
 N,N-Didesmethyldiphenhydramine	C1=CC=C(C=C1)C(C2=CC=CC=C2)OCCN
 Complestatin	CN1[C@@H](CC2=CC=C(C=C2)OC3=CC4=CC(=C3O)C5=CC6=C(C=C5)C(=CN6)C[C@H](C(=O)N[C@@H](C(=O)N[C@H]4C(=O)N[C@@H](C1=O)C7=CC(=C(C(=C7)Cl)O)Cl)C8=CC(=C(C(=C8)Cl)O)Cl)NC(=O)C(=O)C9=CC(=C(C(=C9)Cl)O)Cl)C(=O)N[C@H](C1=CC=C(C=C1)O)C(=O)O
+Carbetamide	CCNC(=O)[C@H](C)OC(=O)NC1=CC=CC=C1
+Mandimycin	O[C@]12O[C@@H](C[C@@H](O[C@@H]3O[C@H](C)[C@@H](O)[C@H](N)[C@@H]3O)\C=C\C=C\C=C\C=C\C=C\CC/C=C/[C@H](C)[C@@H](O[C@@H]3O[C@@H](C)[C@H](O[C@@H]4O[C@@H](C)[C@H](O)[C@H](OC)C4)[C@H](O)C3)[C@@H](C)[C@H](C)OC(=O)C[C@H](O)CC(=O)C[C@H](O)CC[C@@H](O)[C@H](O)C2)[C@H](C(O)=O)[C@@H](O)C1
+Β-Acetyldigoxin	C[C@@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2CC[C@]3([C@@H](C2)CC[C@@H]4[C@@H]3C[C@H]([C@]5([C@@]4(CC[C@@H]5C6=CC(=O)OC6)O)C)O)C)O)O[C@H]7C[C@@H]([C@@H]([C@H](O7)C)O[C@H]8C[C@@H]([C@@H]([C@H](O8)C)OC(=O)C)O)O
+Terbutryn	CCNC1=NC(=NC(=N1)SC)NC(C)(C)C
+Mecetronium ethyl sulfate	CCCCCCCCCCCCCCCC[N+](C)(C)CC.CCOS(=O)(=O)[O-]
+2-Methyl-4,6-dinitrophenol	CC1=CC(=CC(=C1O)[N+](=O)[O-])[N+](=O)[O-]
+Chromafenozide	CC1=CC(=CC(=C1)C(=O)N(C(C)(C)C)NC(=O)C2=C(C3=C(C=C2)OCCC3)C)C
