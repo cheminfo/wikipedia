@@ -25369,6 +25369,7 @@ N-Desmethyldiphenhydramine	CNCCOC(C1=CC=CC=C1)C2=CC=CC=C2
 Saskemycin	O[C@H]1[C@@H](OC)[C@@H](CO)O[C@@H](O[C@@H]2[C@@H](O)[C@H](O[C@@H]3[C@@H](O)[C@H](O[C@H]4[C@@H](OC(N)=O)[C@H](CO)O[C@@H](NC(=N)NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(NCCCCNC(=O)CCCCCCCCCCNC(N)=NC)=NC)=NC)=NC)=NC)[C@@H]4O)O[C@H](CO)[C@H]3NC(=O)C)O[C@H](CO)[C@@H]2O)[C@@H]1O
 N,N-Didesmethyldiphenhydramine	C1=CC=C(C=C1)C(C2=CC=CC=C2)OCCN
 Complestatin	CN1[C@@H](CC2=CC=C(C=C2)OC3=CC4=CC(=C3O)C5=CC6=C(C=C5)C(=CN6)C[C@H](C(=O)N[C@@H](C(=O)N[C@H]4C(=O)N[C@@H](C1=O)C7=CC(=C(C(=C7)Cl)O)Cl)C8=CC(=C(C(=C8)Cl)O)Cl)NC(=O)C(=O)C9=CC(=C(C(=C9)Cl)O)Cl)C(=O)N[C@H](C1=CC=C(C=C1)O)C(=O)O
+Metazachlor	CC1=C(C(=CC=C1)C)N(CN2C=CC=N2)C(=O)CCl
 Carbetamide	CCNC(=O)[C@H](C)OC(=O)NC1=CC=CC=C1
 Mandimycin	O[C@]12O[C@@H](C[C@@H](O[C@@H]3O[C@H](C)[C@@H](O)[C@H](N)[C@@H]3O)\C=C\C=C\C=C\C=C\C=C\CC/C=C/[C@H](C)[C@@H](O[C@@H]3O[C@@H](C)[C@H](O[C@@H]4O[C@@H](C)[C@H](O)[C@H](OC)C4)[C@H](O)C3)[C@@H](C)[C@H](C)OC(=O)C[C@H](O)CC(=O)C[C@H](O)CC[C@@H](O)[C@H](O)C2)[C@H](C(O)=O)[C@@H](O)C1
 Β-Acetyldigoxin	C[C@@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2CC[C@]3([C@@H](C2)CC[C@@H]4[C@@H]3C[C@H]([C@]5([C@@]4(CC[C@@H]5C6=CC(=O)OC6)O)C)O)C)O)O[C@H]7C[C@@H]([C@@H]([C@H](O7)C)O[C@H]8C[C@@H]([C@@H]([C@H](O8)C)OC(=O)C)O)O
@@ -25376,3 +25377,10 @@ Terbutryn	CCNC1=NC(=NC(=N1)SC)NC(C)(C)C
 Mecetronium ethyl sulfate	CCCCCCCCCCCCCCCC[N+](C)(C)CC.CCOS(=O)(=O)[O-]
 2-Methyl-4,6-dinitrophenol	CC1=CC(=CC(=C1O)[N+](=O)[O-])[N+](=O)[O-]
 Chromafenozide	CC1=CC(=CC(=C1)C(=O)N(C(C)(C)C)NC(=O)C2=C(C3=C(C=C2)OCCC3)C)C
+4-HO-iPALT	CC(C)N(CCC1=CNC2=C1C(=CC=C2)O)CC=C
+N-Acetyl-N-desmethyldiphenhydramine	CC(=O)NCCOC(C1=CC=CC=C1)C2=CC=CC=C2
+Diphenylmethoxyacetic acid	COC(C1=CC=CC=C1)(C2=CC=CC=C2)C(=O)O
+PSIL-006	CC(=O)OC1=CC=CC2=C1C(=C(N2)Br)CCN(C)C
+Potassium hydroxylaminedisulfonate	N(O)(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+]
+2-Bromopsilocin	CN(C)CCC1=C(NC2=C1C(=CC=C2)O)Br
+Manikomycin	O=C1O[C@H](C)[C@H](NC(=O)[C@H](NC(=O)[C@H](NC(=O)[C@H](N)CCCNC(=N)N)CCCN)Cc2ccccc2)C(=O)N[C@H](CC(=O)N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](C(=O)N[C@H]1Cc1nc[NH]c1)[C@H](O)C
