@@ -5033,6 +5033,7 @@ Glucobrassicin	c1ccc2c(c1)c(c[nH]2)C/C(=N/OS(=O)(=O)O)/S[C@H]3[C@@H]([C@H]([C@@H
 Tuftsin	O=C(N[C@@H](CCCNC(N)=N)C(O)=O)[C@@H]1CCCN1C(=O)[C@H](CCCCN)NC(=O)[C@@H](N)[C@@H](C)O
 Fenoxycarb	O=C(OCC)NCCOc2ccc(Oc1ccccc1)cc2
 3-Hydroxypropionic acid	O=C(O)CCO
+Bisulfate	O[S](=O)(=O)[O-]
 Trilostane	N#C\C4=C(/O)[C@H]5O[C@]35[C@]([C@@H]2[C@H]([C@H]1[C@]([C@@H](O)CC1)(C)CC2)CC3)(C)C4
 Hydroxytyrosol	Oc1ccc(cc1O)CCO
 Phthalimide	O=C2c1ccccc1C(=O)N2
@@ -21210,7 +21211,6 @@ Dysprosium(III) selenide	[Se-2].[Se-2].[Se-2].[Dy+3].[Dy+3]
 Germanium diselenide	[Ge](=[Se])=[Se]
 Diacetamide	CC(=O)NC(=O)C
 Rubidium germanium iodide	[Ge+2].[I-].[I-].[I-].[Rb+]
-Einsteinium(II) chloride	[Es+2].[Cl-].[Cl-]
 Hassium tetroxide	O=[Hs](=O)(=O)=O
 Seaborgium hexacarbonyl	O=C=[Sg](=C=O)(=C=O)(=C=O)(=C=O)=C=O
 Einsteinium oxychloride	[Es+3].[Cl-].[O-2]
@@ -21729,7 +21729,6 @@ FEM-1689	FC(F)(F)c1ccc(cc1)c1cc2c(cc1)C1CC2N(CC1)CCCO
 KNT-127	CN1CC[C@]23CC4=NC5=CC=CC=C5C=C4C[C@]2([C@H]1CC6=C3C=C(C=C6)O)O
 Molybdenum nitride	[Mo].[Mo].[N]
 Gadolinium(III) nitride	[Gd]#N
-Parietinic acid	COC1=CC2=C(C(=C1)O)C(=O)C3=C(C2=O)C=C(C=C3O)C(=O)O
 CHEB	CCC1(C(=O)NC(=O)NC1=O)CC=C2CCCCC2
 Curium nitride	[Cm]#N
 Triphenylbismuthine	C1=CC=C(C=C1)[Bi](C2=CC=CC=C2)C3=CC=CC=C3
@@ -21745,7 +21744,6 @@ Ro 19-4603	CC(C)(C)OC(=O)C1=C2CN(C(=O)C3=C(N2C=N1)C=CS3)C
 ALX-1393	C1=CC=C(C=C1)COC2=CC=CC=C2C(C3=CC(=CC=C3)F)OCC(C(=O)O)N
 JNJ-20788560	CCN(CC)C(=O)C1=CC2=C(C=C1)C(=C3CC4CCC(C3)N4)C5=CC=CC=C5O2
 Coriamyrtin	CC(=C)C1C2CC3(C4(CO4)C5C(C3(C1C(=O)O2)O)O5)C
-Fallacinal	COC1=CC2=C(C(=C1)O)C(=O)C3=C(C2=O)C=C(C=C3O)C=O
 ADL-5747	CCN(CC)C(=O)C1=CC(=C(C=C1)C2=CC3(CCNCC3)OC4=CC=CC=C42)O
 Methocinnamox	CC1=CC=C(C=C1)/C=C/C(=O)N[C@@]23CCC(=O)[C@H]4[C@@]25CCN([C@@H]3CC6=C5C(=C(C=C6)O)O4)CC7CC7
 Tetralithiomethane	[Li]C([Li])([Li])[Li]
@@ -21758,7 +21756,6 @@ Ro65-6570	C1CN(CCC12C(=O)NCN2C3=CC=CC=C3)C4CC5=CC=CC6=C5C4=CC=C6
 5-Nitro-DMT	CN(C)CCC1=CNC2=C1C=C(C=C2)[N+](=O)[O-]
 Sodium hexafluorotitanate	[Na+].[Na+].F[Ti-2](F)(F)(F)(F)F
 DOB-2-DRAGONFLY-5-BUTTERFLY	CC(CC1=C2CCCOC2=C(C3=C1OC=C3)Br)N
-Fallacinol	COC1=CC2=C(C(=C1)O)C(=O)C3=C(C2=O)C=C(C=C3O)CO
 Potassium hexafluorotitanate	[F-].[F-].F[Ti](F)(F)F.[K+].[K+]
 Bisphenol-A bis(diphenyl phosphate)	CC(C)(C1=CC=C(C=C1)OP(=O)(OC2=CC=CC=C2)OC3=CC=CC=C3)C4=CC=C(C=C4)OP(=O)(OC5=CC=CC=C5)OC6=CC=CC=C6
 WAY-470	C1CCCC2=C(CC1)C3=CC=CC4=C3N2CCNC4
@@ -21779,10 +21776,8 @@ Promethium(III) oxalate	C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-
 Cresomycin	CC(C)C[C@@H]1CCO[C@@H]2[C@H](CN[C@@H]2C(=O)N[C@@H]3[C@H](C)\C=C/CCS[C@H]4O[C@H]3[C@H](O)[C@H](O)[C@H]4O)C1
 5α-Pregnane-3α,11β-diol-20-one	CC(=O)C1CCC2C1(CC(C3C2CCC4C3(CCC(C4)O)C)O)C
 Iboxamycin	C[C@@H]([C@H]([C@@H]1[C@@H]([C@@H]([C@H]([C@H](O1)SC)O)O)O)NC(=O)[C@@H]2[C@H]3[C@@H](C[C@@H](CCO3)CC(C)C)CN2)Cl
-Connorstictic acid	Cc1cc(O)c(CO)c2c1C(=O)Oc1c(C)c(O)c3c(c1O2)C(O)OC3=O
 WAY-261240	C1CC2=C(C(=CC=C2)C3=C(C=CC=C3Cl)Cl)O[C@H]1CN
 RTI-160	CN1C2CCC1[C@H]([C@H](C2)OC(=O)C3=CC=CC=C3)C(=O)N(C)C
-Confluentic acid	CCCCCC1=C(C(=CC(=C1)OC(=O)C2=C(C=C(C=C2O)OC)CC(=O)CCCCC)OC)C(=O)O
 Telluromethionine	C[Te]CCC(C(=O)O)N
 N1-Methyl-4-pyridone-3-carboxamide	CN1C=CC(=O)C(=C1)C(=O)N
 Danicopan	CC(=O)c1nn(CC(=O)N2C[C@H](F)C[C@H]2C(=O)Nc2cccc(Br)n2)c2ccc(-c3cnc(C)nc3)cc12
@@ -21917,7 +21912,6 @@ Methylammonium formate	C[NH3+].C(=O)[O-]
 9-Oxodecenoic acid	CC(=O)CCCCC/C=C/C(=O)O
 2-Hydroxy-1-naphthoic acid	C1=CC=C2C(=C1)C=CC(=C2C(=O)O)O
 Thorium dichloride	[Th+2].[Cl-].[Cl-]
-Californium dichloride	[Cf+2].[Cl-].[Cl-]
 Dimdazenil	Clc4cccc3n2cnc(c1nc(on1)CN(C)C)c2CN(C(=O)c34)C
 Aumolertinib	CN(C)CCN(C)C1=CC(=C(C=C1NC(=O)C=C)NC2=NC=CC(=N2)C3=CN(C4=CC=CC=C43)C5CC5)OC
 Surufatinib	CC1=CC2=C(N1)C=CC(=C2)OC3=NC(=NC=C3)NC4=CC=CC(=C4)CS(=O)(=O)NCCN(C)C
@@ -22632,7 +22626,6 @@ Aminoxytriphene	CN(C)CC(=C(C1=CC=C(C=C1)OC)C2=CC=C(C=C2)OC)C3=CC=C(C=C3)OC
 Hafnium(IV) sulfate	[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Hf+4]
 Hafnium(IV) sulfate	[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Hf+4].O.O.O.O
 Ensartinib	C[C@@H](OC1=C(N)N=NC(=C1)C(=O)NC2=CC=C(C=C2)C(=O)N3C[C@H](C)N[C@H](C)C3)C4=C(Cl)C(F)=CC=C4Cl
-Grayanic acid	CCCCCCCC1=C(C(=CC2=C1OC3=C(C(=CC(=C3)OC)C)C(=O)O2)O)C(=O)O
 Ilunocitinib	N#CCC1(n2cc(-c3ncnc4[nH]ccc34)cn2)CN(S(=O)(=O)C2CC2)C1
 Heptyl butyrate	CCCCCCCOC(=O)CCC
 Zastaprazan	CC1=C(C(=CC=C1)C)CNC2=CC(=CN3C2=NC(=C3C)C)C(=O)N4CCC4
@@ -22690,7 +22683,6 @@ Fumarprotocetraric acid	CC1=CC(=C(C2=C1C(=O)OC3=C(O2)C(=C(C(=C3COC(=O)/C=C/C(=O)
 Enzomenib	CC(C)N(C(C)C)C(=O)C1=C(C=CC(=C1)F)OC2=CN=CN=C2N3CC4(C3)CCN(CC4)C(=O)[C@@H]5[C@@H]6CC[C@H](N5)CC6=C
 Epsametostat	CC1=NN=C(C=C1)C2=C3C=C(C(=C(N3C=C2)[C@@H](C)N4CCN(CC4)CC(F)(F)F)C)C(=O)NCC5=C(C=C(NC5=O)C)OC
 Chromium(III) selenide	[Cr+3].[Cr+3].[Se-2].[Se-2].[Se-2]
-Chiodectonic acid	COC1=C(O)C(=O)c2c(c(O)c3oc(C(C)=O)c(O)c3c2O)C1=O
 Copper(II) selenide	[Cu].[Se]
 RO5073012	CC(C)N(CC1=CN=CN1)C2=CC=C(C=C2)Cl
 R-salt	C1N(CN(CN1N=O)N=O)N=O
@@ -22698,7 +22690,6 @@ R-salt	C1N(CN(CN1N=O)N=O)N=O
 L-687,414	C[C@H]1CN(C(=O)[C@H]1N)O
 Ga-68-Trivehexin	C[C@H]1C(=O)N[C@H](C(=O)N2CCC[C@@H]2C(=O)N([C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N1)CC(C)C)CC(=O)O)CCCNC(=N)N)CC3=CC=C(C=C3)O)CCCCNC(=O)CCC4=CN(N=N4)CCCNC(=O)CCP(=O)(CN5CCN(CCN(CC5)CP(=O)(CCC(=O)NCCCN6C=C(N=N6)CCC(=O)NCCCC[C@H]7C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N8CCC[C@@H]8C(=O)N7C)CC9=CC=C(C=C9)O)C)CC(C)C)CC(=O)O)CCCNC(=N)N)CC1=CC=C(C=C1)O)[O-])CP(=O)(CCC(=O)NCCCN1C=C(N=N1)CCC(=O)NCCCC[C@H]1C(=O)N[C@H](C(=O)N[C@H](C(=O)NCC(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N2CCC[C@@H]2C(=O)N1C)CC1=CC=C(C=C1)O)C)CC(C)C)CC(=O)O)CCCNC(=N)N)CC1=CC=C(C=C1)O)[O-])[O-])C)CC1=CC=C(C=C1)O.[68Ga+3]
 Lenacil	C1CCC(CC1)N2C(=O)C3=C(CCC3)NC2=O
-Nephroarctin	O=CC=1C(O)=C(C=O)C(=C(C(=O)OC=2C(=C(OC)C=C(C2C)C)C)C1O)C
 2-Phenylmorpholine	C1COC(CN1)C2=CC=CC=C2
 Glycerol triglycidyl ether	C1C(O1)COCC(COCC2CO2)OCC3CO3
 Α,N,N,O-TeMS	CC(CC1=CNC2=C1C=C(C=C2)OC)N(C)C
@@ -22757,7 +22748,6 @@ EPTC (herbicide)	N(C(SCC)=O)(CCC)CCC
 Rebimastat	CNC(=O)[C@@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](S)CCN1C(=O)N(C)C(C)(C)C1=O)C(C)(C)C
 Γ-Fagarine	COC1=CC=CC2=C1N=C3C(=C2OC)C=CO3
 Tetrakis(acetoxymercuri)methane	CC(=O)O[Hg]C([Hg]OC(=O)C)([Hg]OC(=O)C)[Hg]OC(=O)C
-Protolichesterinic acid	O=C1OC(CCCCCCCCCCCCC)C(C(=O)O)C1=C
 Plutonium(IV) sulfate	O=S(=O)([O-])[O-].O=S(=O)([O-])[O-].[Pu+4]
 Plutonium(IV) sulfate	O=S(=O)([O-])[O-].O=S(=O)([O-])[O-].[Pu+4].O.O.O.O
 Vioxanthin	C[C@@H]1CC2=C(C(=C3C(=C2)C=C(C(=C3O)C4=C(C5=C(C6=C(C[C@H](OC6=O)C)C=C5C=C4OC)O)O)OC)O)C(=O)O1
@@ -22791,11 +22781,9 @@ Homo-MDMA	CC(C)CN(C)C1=CC2=C(C=C1)OCO2
 Homo-MDA	CC(CCC1=CC2=C(C=C1)OCO2)N
 6-AB	C1CC(CC2=CC=CC=C2C1)N
 7-AB	C1CC2=CC=CC=C2CCC1N
-Olivetoric acid	CCCCCC1=C(C(=CC(=C1)OC(=O)C2=C(C=C(C=C2O)O)CC(=O)CCCCC)O)C(=O)O
 Leritrelvir	C1CCC(CC1)[C@@H](C(=O)N2C[C@@H]3CCC[C@@H]3[C@H]2C(=O)N[C@@H](C[C@@H]4CCNC4=O)C(=O)C(=O)NC5CCCC5)NC(=O)C(F)(F)F
 Ingavirin	C1=C(NC=N1)CCNC(=O)CCCC(=O)O
 Ammonium selenate	[NH4+].[NH4+].[O-][Se](=O)(=O)[O-]
-Thiophanic acid	CC1=C2C(=C(C(=C1Cl)O)Cl)OC3=C(C(=C(C(=C3C2=O)O)Cl)O)Cl
 Iodoantipyrine	CC1=C(C(=O)N(N1C)C2=CC=CC=C2)I
 2,5-Dimethoxy-4-cyanoamphetamine	CC(CC1=CC(=C(C=C1OC)C#N)OC)N
 5-APBT	CC(CC1=CC2=C(C=C1)SC=C2)N
@@ -24022,7 +24010,6 @@ TMU4142	O[C](CNCCCN1C(=O)CC2(CCCC2)CC1=O)COc3cccc4[nH]ccc34
 Propofol hemisuccinate	CC(C)C1=C(C(=CC=C1)C(C)C)OC(=O)CCC(=O)O
 2-Imidazolidinone	O=C1NCCN1
 Sevabertinib	COC1=C(C=CC=C1Cl)NC2=C(NC3=C2C(=O)NCC3)C4=C(C=NC=C4)OC[C@@H]5COCCO5
-Pannarin	CC1=CC(=C(C2=C1OC3=C(C(=C(C(=C3C(=O)O2)C)Cl)O)C=O)C)OC
 3,4,5-Trimethoxyphenoxyethylamine	COC1=CC(=CC(=C1OC)OC)OCCN
 Daporinad	C1CN(CCC1CCCCNC(=O)/C=C/C2=CN=CC=C2)C(=O)C3=CC=CC=C3
 Padnarsertib	C1CN(CCC1(F)F)C(=O)C2=CC=C(C=C2)C3=CC(=C4C(=C3)C=C(O4)CNC(=O)/C=C/C5=CN=C(C=C5)N)C6=CC=C(C=C6)F
@@ -24089,13 +24076,11 @@ Cortagen	C[C@@H](C(=O)N[C@@H](CCC(=O)O)C(=O)N[C@@H](CC(=O)O)C(=O)N1CCC[C@H]1C(=O
 Triphenylmethyl hydroperoxide	C1=CC=C(C=C1)C(C2=CC=CC=C2)(C3=CC=CC=C3)OO
 Quinaldic acid	C1=CC=C2C(=C1)C=CC(=N2)C(=O)O
 McN-5558	C1C[C@@H]2C3=CC=CC=C3[C@@H](CN2C1)C4=CC(=CC=C4)C(F)(F)F
-Hypostictic acid	CC1=CC(=C(C2=C1C(=O)OC3=C(O2)C4=C(C(=C3C)O)C(=O)OC4O)C)OC
 Indanol	OC1CCc2ccccc21
 Indanol	OC1Cc2ccccc2C1
 Indanol	Oc1cccc2c1CCC2
 Indanol	Oc1ccc2c(c1)CCC2
 Oolonghomobisflavan B	C1C(C(OC2=C1C(=CC(=C2CC3=C(C4=C(C=C3O)OC(C(C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)C6=CC(=C(C(=C6)O)O)O)O)O)O)C7=CC(=C(C(=C7)O)O)O)OC(=O)C8=CC(=C(C(=C8)O)O)O
-Perlatolic acid	CCCCC1=C(C(=CC(=C1)OC)O)C(=O)OC2=CC(=C(C(=C2)O)C(=O)O)CCCCC
 Hydrindane	C1CCC2CCCC2C1
 4-Methylacetophenone	CC1=CC=C(C=C1)C(=O)C
 Methionine sulfone	CS(=O)(=O)CC[C@@H](C(=O)O)N
@@ -24513,7 +24498,6 @@ Ethylphosphine	CCP
 Thioacetaldehyde	CC=S
 5-Methylpsilocybin	CC1=C(C2=C(C=C1)NC=C2CCN(C)C)OP(=O)(O)O
 Cleminorexton	C1C[C@@H]([C@@H]2CC3=C(C(=CC=C3)C4=C(C(=CC(=C4)F)F)OCCC(=O)N2C1)F)NS(=O)(=O)C5(CC5)F
-Erythrin	CC1=C(C(=O)OC2=CC(C)=C(C(=O)OC[C@H](O)[C@H](O)CO)C(O)=C2)C(O)=CC(O)=C1
 Atherosperminine	CN(C)CCC1=CC(=C(C2=C1C=CC3=CC=CC=C32)OC)OC
 Oxazosulfyl	CCS(=O)(=O)C1=C(N=CC=C1)C2=NC3=C(O2)C=CC(=C3)S(=O)(=O)C(F)(F)F
 MQ02-439	COC1=C2C3=CC=CC=C3CC4C2=C(CCN4)C=C1
@@ -25384,3 +25368,10 @@ PSIL-006	CC(=O)OC1=CC=CC2=C1C(=C(N2)Br)CCN(C)C
 Potassium hydroxylaminedisulfonate	N(O)(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+]
 2-Bromopsilocin	CN(C)CCC1=C(NC2=C1C(=CC=C2)O)Br
 Manikomycin	O=C1O[C@H](C)[C@H](NC(=O)[C@H](NC(=O)[C@H](NC(=O)[C@H](N)CCCNC(=N)N)CCCN)Cc2ccccc2)C(=O)N[C@H](CC(=O)N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](C(=O)N[C@H]1Cc1nc[NH]c1)[C@H](O)C
+5-Hydroxymethyluracil	C1=C(C(=O)NC(=O)N1)CO
+Cyetodezitramide	CCC(=O)C(CCN1CCC(CC1)N2C3=CC=CC=C3N(C2=O)CCC#N)(C4=CC=CC=C4)C5=CC=CC=C5
+Heptafulvalene	C1=CC=CC(C=C1)=C2C=CC=CC=C2
+Etodezitramide	CCC(=O)C(CCN1CCC(CC1)N2C3=CC=CC=C3NC2=O)(C4=CC=CC=C4)C5=CC=CC=C5
+Diphenhydramine N-glucuronide	C[N+](C)(CCOC(C1=CC=CC=C1)C2=CC=CC=C2)[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)C(=O)[O-])O)O)O
+N-Propionitrile 5-chloro desmethylbrorphine	BrC1=CC=C(CN2CCC(CC2)N2C(N(C3=C2C=CC(=C3)Cl)CCC#N)=O)C=C1
+Dextrorphan-O-glucuronide	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OC5[C@@H]([C@H]([C@@H]([C@H](O5)C(=O)O)O)O)O
