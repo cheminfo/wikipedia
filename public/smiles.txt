@@ -25366,6 +25366,7 @@ N-Acetyl-N-desmethyldiphenhydramine	CC(=O)NCCOC(C1=CC=CC=C1)C2=CC=CC=C2
 Diphenylmethoxyacetic acid	COC(C1=CC=CC=C1)(C2=CC=CC=C2)C(=O)O
 PSIL-006	CC(=O)OC1=CC=CC2=C1C(=C(N2)Br)CCN(C)C
 Potassium hydroxylaminedisulfonate	N(O)(S(=O)(=O)[O-])S(=O)(=O)[O-].[K+].[K+]
+Sulfamoyl chloride	NS(=O)(=O)Cl
 2-Bromopsilocin	CN(C)CCC1=C(NC2=C1C(=CC=C2)O)Br
 Manikomycin	O=C1O[C@H](C)[C@H](NC(=O)[C@H](NC(=O)[C@H](NC(=O)[C@H](N)CCCNC(=N)N)CCCN)Cc2ccccc2)C(=O)N[C@H](CC(=O)N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](CCCNC(N)=N)C(=O)N[C@H](C(=O)N[C@H]1Cc1nc[NH]c1)[C@H](O)C
 5-Hydroxymethyluracil	C1=C(C(=O)NC(=O)N1)CO
@@ -25375,3 +25376,6 @@ Etodezitramide	CCC(=O)C(CCN1CCC(CC1)N2C3=CC=CC=C3NC2=O)(C4=CC=CC=C4)C5=CC=CC=C5
 Diphenhydramine N-glucuronide	C[N+](C)(CCOC(C1=CC=CC=C1)C2=CC=CC=C2)[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)C(=O)[O-])O)O)O
 N-Propionitrile 5-chloro desmethylbrorphine	BrC1=CC=C(CN2CCC(CC2)N2C(N(C3=C2C=CC(=C3)Cl)CCC#N)=O)C=C1
 Dextrorphan-O-glucuronide	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OC5[C@@H]([C@H]([C@@H]([C@H](O5)C(=O)O)O)O)O
+3-Hydroxymorphinan-sulfate	[H][C@]12CCCC[C@]11CCN[C@H]2CC2=C1C=C(OS(O)(=O)=O)C=C2
+Japonilure	CCCCCCCC/C=C\[C@H]1CCC(=O)O1
+Ammonium icosanoate	[NH4+].CCCCCCCCCCCCCCCCCCCC([O-])=O
