@@ -5869,6 +5869,7 @@ Rolicyclidine	c1ccccc1C3(N2CCCC2)CCCCC3
 Eticyclidine	CCNC1(CCCCC1)C2=CC=CC=C2
 Tenocyclidine	C1(C2(CCCCC2)N3CCCCC3)=CC=CS1
 Lisdexamfetamine	O=C(N[C@H](Cc1ccccc1)C)[C@@H](N)CCCCN
+Lisdexamfetamine	O=C(NC(C)CC=1C=CC=CC1)C(N)CCCCN.O=S(=O)(O)C
 2C-T-15	COc2cc(SC1CC1)c(cc2CCN)OC
 2C-T-17	CC(CC)Sc1cc(OC)c(cc1OC)CCN
 Mexazolam	Clc1ccccc1C42OCC(N2CC(=O)Nc3c4cc(Cl)cc3)C
@@ -25379,3 +25380,6 @@ Dextrorphan-O-glucuronide	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OC5[C@@H]
 3-Hydroxymorphinan-sulfate	[H][C@]12CCCC[C@]11CCN[C@H]2CC2=C1C=C(OS(O)(=O)=O)C=C2
 Japonilure	CCCCCCCC/C=C\[C@H]1CCC(=O)O1
 Ammonium icosanoate	[NH4+].CCCCCCCCCCCCCCCCCCCC([O-])=O
+3-Hydroxymorphinan O-glucuronide	C1CC[C@]23CCN[C@H]([C@H]2C1)CC4=C3C=C(C=C4)OC5[C@@H]([C@H]([C@@H]([C@H](O5)C(=O)O)O)O)O
+Dextrorphan sulfate	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OS(=O)(=O)O
+N-Desmethyldoxylamine	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCNC
