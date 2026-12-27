@@ -21779,6 +21779,7 @@ Cresomycin	CC(C)C[C@@H]1CCO[C@@H]2[C@H](CN[C@@H]2C(=O)N[C@@H]3[C@H](C)\C=C/CCS[C
 Iboxamycin	C[C@@H]([C@H]([C@@H]1[C@@H]([C@@H]([C@H]([C@H](O1)SC)O)O)O)NC(=O)[C@@H]2[C@H]3[C@@H](C[C@@H](CCO3)CC(C)C)CN2)Cl
 WAY-261240	C1CC2=C(C(=CC=C2)C3=C(C=CC=C3Cl)Cl)O[C@H]1CN
 RTI-160	CN1C2CCC1[C@H]([C@H](C2)OC(=O)C3=CC=CC=C3)C(=O)N(C)C
+Confluentic acid	CCCCCC1=C(C(=CC(=C1)OC(=O)C2=C(C=C(C=C2O)OC)CC(=O)CCCCC)OC)C(=O)O
 Telluromethionine	C[Te]CCC(C(=O)O)N
 N1-Methyl-4-pyridone-3-carboxamide	CN1C=CC(=O)C(=C1)C(=O)N
 Danicopan	CC(=O)c1nn(CC(=O)N2C[C@H](F)C[C@H]2C(=O)Nc2cccc(Br)n2)c2ccc(-c3cnc(C)nc3)cc12
@@ -25383,3 +25384,5 @@ Ammonium icosanoate	[NH4+].CCCCCCCCCCCCCCCCCCCC([O-])=O
 3-Hydroxymorphinan O-glucuronide	C1CC[C@]23CCN[C@H]([C@H]2C1)CC4=C3C=C(C=C4)OC5[C@@H]([C@H]([C@@H]([C@H](O5)C(=O)O)O)O)O
 Dextrorphan sulfate	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OS(=O)(=O)O
 N-Desmethyldoxylamine	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCNC
+N,N-Didesmethyldoxylamine	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCN
+Cystobactamid	CC(C)OC1=C(C=CC(=C1)C(=O)O)NC(=O)C2=C(C(=C(C=C2)NC(=O)C3=CC=C(C=C3)NC(=O)[C@H]([C@@H](C(=O)N)OC)NC(=O)C4=CC=C(C=C4)NC(=O)C5=CC=C(C=C5)[N+](=O)[O-])OC(C)C)O
