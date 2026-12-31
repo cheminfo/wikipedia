@@ -14747,7 +14747,7 @@ N,α-Diethylphenethylamine	C(C)NC(CC1=CC=CC=C1)CC
 SR-57227	ClC1=CC=CC(N2CCC(N)CC2)=N1
 Anonaine	C1CN[C@@H]2CC3=CC=CC=C3C4=C2C1=CC5=C4OCO5
 Asimilobine	COC1=C(C=C2CCN[C@H]3C2=C1C4=CC=CC=C4C3)O
-Mesembranol	CN1CC[C@]2([C@@H]1C[C@@H](CC2)O)c3ccc(c(c3)OC)OC
+Mesembranol	CN1CC[C@]2([C@@H]1C[C@@H](CC2)O)C3=CC(=C(C=C3)OC)OC
 Arisugacin A	C[C@@]12CC[C@@]3([C@@]([C@]1(CC4=C(O2)C=C(OC4=O)C5=CC(=C(C=C5)OC)OC)O)(C(=O)C=CC3(C)C)C)O
 Tortuosamine	CNCC[C@@]1(CCC2=C(C1)C=CC=N2)C3=CC(=C(C=C3)OC)OC
 Niobium triselenide	[Se]=[Nb]1[Se][Se]1
@@ -25384,6 +25384,7 @@ Ammonium icosanoate	[NH4+].CCCCCCCCCCCCCCCCCCCC([O-])=O
 3-Hydroxymorphinan O-glucuronide	C1CC[C@]23CCN[C@H]([C@H]2C1)CC4=C3C=C(C=C4)OC5[C@@H]([C@H]([C@@H]([C@H](O5)C(=O)O)O)O)O
 Dextrorphan sulfate	CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OS(=O)(=O)O
 N-Desmethyldoxylamine	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCNC
+Laroprovstat	C1C[C@@H](C[C@H]1NC2=NC=C(C=C2)N3C=CC=CC3=O)NC4=NC=C(C=N4)OC(F)F
 N,N-Didesmethyldoxylamine	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCN
 Cystobactamid	CC(C)OC1=C(C=CC(=C1)C(=O)O)NC(=O)C2=C(C(=C(C=C2)NC(=O)C3=CC=C(C=C3)NC(=O)[C@H]([C@@H](C(=O)N)OC)NC(=O)C4=CC=C(C=C4)NC(=O)C5=CC=C(C=C5)[N+](=O)[O-])OC(C)C)O
 Doxylamine N-oxide	CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCC[N+](C)(C)[O-]
@@ -25396,3 +25397,13 @@ Topramezone	CC1=C(C=CC(=C1C2=NOCC2)S(=O)(=O)C)C(=O)C3=CNN(C3=O)C
 Gallium(I,III) chloride	[Ga+].Cl[Ga-](Cl)(Cl)Cl
 Lysocin E	CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)O[C@@H]([C@@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N([C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@@H](C(=O)N1)CC2=CNC3=CC=CC=C32)CCC(=O)N)CCC(=O)O)CCCN=C(N)N)CC(C)C)CC4=CC=CC=C4)C)CO)CCCN=C(N)N)NC(=O)C[C@@H](CC(C)C)O)C)[C@@H](C)O
 2-Chloro-1-methylpyridin-1-ium iodide	C[n+]1ccccc1Cl.[I-]
+Mesembrenol	CN1CC[C@]2([C@@H]1C[C@@H](C=C2)O)C3=CC(=C(C=C3)OC)OC
+Nybomycin	CC1=CC(=O)N2COC3=C2C1=CC4=C3N(C(=O)C=C4CO)C
+Cymoxanil	CCNC(=O)NC(=O)/C(=N/OC)/C#N
+MDMB-FUBTHINACA	O=C(N[C@H](C(OC)=O)C(C)(C)C)C1=NN(CC2=CC=C(F)C=C2)C3=C1CCCC3
+Thionyl chloride fluoride	O=S(F)Cl
+Tetraconazole	C1=CC(=C(C=C1Cl)Cl)C(CN2C=NC=N2)COC(C(F)F)(F)F
+4-Chlorocathinone	CC(C(=O)C1=CC=C(C=C1)Cl)N
+Turbinmicin	C/C=C/C=C/C=C/C(=O)O[C@@H]1C=CC[C@@H]2[C@@H]1OC3=C4C5=C(C(=C3C2=O)O)[C@@]6([C@H](C[C@H]5OCO4)C(=O)C7=C(C6=O)C(=O)NC(=C7)C)O
+3-Fluorophenetrazine	CCC1NCCOC1C2=CC(=CC=C2)F
+Closthioamide	C1=CC(=CC=C1C(=S)NCCC(=S)NCCC(=S)NCCCNC(=S)CCNC(=S)CCNC(=S)C2=CC=C(C=C2)O)O
