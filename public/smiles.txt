@@ -14808,6 +14808,8 @@ Oliceridine	COc1ccsc1CNCC[C@]2(CCOC3(CCCC3)C2)c4ccccn4
 6'-Guanidinonaltrindole	c1cc2c(cc1NC(=N)N)[nH]c3c2CC4(C5Cc6ccc(c7c6C4(C3O7)CCN5CC8CC8)O)O
 9-Carboxymethoxymethylguanine	C1=NC2=C(N1COCC(=O)O)N=C(NC2=O)N
 3-Bromocytisine	c1cc2n(c(=O)c1Br)C[C@H]3C[C@@H]2CNC3
+Dithiin	C1=CSSC=C1
+Dithiin	C1=CSC=CS1
 Glycidic acid	C1C(O1)C(=O)O
 Methylthioirontricarbonyl dimer	O=C=[Fe](=C=O)(=C=O)12S(C)[Fe]1(=C=O)(=C=O)(=C=O)S2C
 Barium iodate	[Ba+2].[O-]I(=O)=O.[O-]I(=O)=O
@@ -25029,7 +25031,6 @@ Copper(II) tungstate	[O-][W](=O)(=O)[O-].[Cu+2]
 N,N-Dimethyl-L-tryptophan	CN(C)[C@@H](Cc1c[nH]c2c1cccc2)C(O)=O
 4-Hydroxygramine	CN(C)CC1=CNC2=C1C(=CC=C2)O
 Barium thiosulfate	[O-]S(=O)(=S)[O-].[Ba+2]
-Iron monoboride	[B].[Fe]
 Gallium(I,III) iodide	[Ga+].I[Ga-](I)(I)I
 Indium(I,III) iodide	[In+].I[In-](I)(I)I
 Dysprosium(II) bromide	Br[Dy]Br
@@ -25044,7 +25045,6 @@ Actinium(III) oxalate	C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-])
 Actinium(III) oxalate	C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-])[O-].C(=O)(C(=O)[O-])[O-].[Ac+3].[Ac+3].O.O.O.O.O.O.O.O.O.O
 Cerium(III) tungstate	[O-][W](=O)(=O)[O-].[O-][W](=O)(=O)[O-].[O-][W](=O)(=O)[O-].[Ce+3].[Ce+3]
 Barium bromite	[Ba+2].O=[Br][O-].O=[Br][O-]
-Gadolinium phosphate	[O-]P(=O)([O-])[O-].[Gd+3]
 Lanthanum phosphate	[O-]P(=O)([O-])[O-].[La+3]
 Lanthanum phosphate	O.[O-]P(=O)([O-])[O-].[La+3]
 Terbium phosphate	[O-]P(=O)([O-])[O-].[Tb+3]
@@ -25130,8 +25130,6 @@ Gadolinium arsenate	O=[As]([O-])([O-])[O-].[Gd+3]
 Lanthanum arsenate	[O-][As](=O)([O-])[O-].[La+3]
 Holmium arsenate	[Ho+3].[O-][As]([O-])([O-])=O
 Ytterbium(III) perchlorate	[Yb+3].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
-Lutetium perchlorate	[Lu+3].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
-Lutetium perchlorate	[Lu+3].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.O.O.O.O.O.O.O.O
 Oxovanadium(IV) perchlorate	O=[V+2].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
 Oxovanadium(IV) perchlorate	O.O.O.O.O.O=Cl(=O)(=O)[O-].[V+2]=O.[O-]Cl(=O)(=O)=O
 Clavicipitic acid	CC(=CC1C2=C3C(=CNC3=CC=C2)CC(N1)C(=O)O)C
@@ -25144,9 +25142,7 @@ Lanthanum perchlorate	O.O.O.O.O.O.O.O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=
 Lanthanum perchlorate	O.O.O.O.O.O.O.O.O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[La+3]
 Thulium perchlorate	[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Tm+3]
 Thulium perchlorate	O.O.O.O.O.O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Tm+3]
-Erbium dihydride	[Er+2].[H-].[H-]
 Erbium carbide	[Er].[C].[C]
-Erbium arsenide	[Er+3].[As-3]
 Erbium antimonide	[Sb].[Er]
 Atoxifent	C1C[C@H]2CN(C[C@@H]1N2C3=CC(=CC=C3)O)CCCC4=CC=CC=C4
 Gadolinium perchlorate	[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Gd+3]
@@ -25167,11 +25163,8 @@ Praseodymium monotelluride	[Pr].[Te]
 Cadmium perchlorate	[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Cd+2]
 Cadmium perchlorate	O.O.O.O.O.O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Cd+2]
 Praseodymium dodecaboride	[Pr].[B].[B].[B].[B].[B].[B].[B].[B].[B].[B].[B].[B]
-Gallium perchlorate	[Ga+3].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
-Gallium perchlorate	O.O.O.O.O.O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[Ga+3]
 Bufol	C[C@H](CCCC(C)(CO)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C
 Bufol	C[C@H](CCCC(C)(CO)O)[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C
-Bismuth perchlorate	[Bi+3].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
 Benzalkonium saccharinate	CCCCCCCCCCCCCC[N+](C)(C)CC1=CC=CC=C1.CCCCCCCCCCCC[N+](C)(C)CC1=CC=CC=C1.C1=CC=C2C(=C1)C(=NS2(=O)=O)[O-]
 Acid Violet 13	C1=CC=C2C(=C1)C=CC=C2N=NC3=C(C4=C(C=C(C=C4C=C3S(=O)(=O)[O-])S(=O)(=O)[O-])O)O.[Na+].[Na+]
 Acid Violet 6	CC(=O)NC1=CC=C(C=C1)N=NC2=C(C3=C(C=C(C=C3C=C2S(=O)(=O)[O-])S(=O)(=O)[O-])O)O.[Na+].[Na+]
@@ -25181,7 +25174,6 @@ Tin(II) perchlorate	[Sn+2].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
 Tin(II) perchlorate	[Sn+2].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O.O.O.O
 Thallium(I) perchlorate	[O-]Cl(=O)(=O)=O.[Tl+]
 Neodymium monoxide	[Nd].[O]
-Samarium monoxide	[Sm].[O]
 Ytterbium(II) oxide	[Sm+2].[O-2]
 Meta-Hydroxyephedrine	CC(C(C1=CC(=CC=C1)O)O)NC
 Mercury(I) perchlorate	[Hg+][Hg+].[O-]Cl(=O)(=O)=O.[O-]Cl(=O)(=O)=O
@@ -25397,13 +25389,18 @@ Topramezone	CC1=C(C=CC(=C1C2=NOCC2)S(=O)(=O)C)C(=O)C3=CNN(C3=O)C
 Gallium(I,III) chloride	[Ga+].Cl[Ga-](Cl)(Cl)Cl
 Lysocin E	CC[C@H](C)[C@H]1C(=O)N[C@H](C(=O)O[C@@H]([C@@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)NCC(=O)N([C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N[C@@H](C(=O)N1)CC2=CNC3=CC=CC=C32)CCC(=O)N)CCC(=O)O)CCCN=C(N)N)CC(C)C)CC4=CC=CC=C4)C)CO)CCCN=C(N)N)NC(=O)C[C@@H](CC(C)C)O)C)[C@@H](C)O
 2-Chloro-1-methylpyridin-1-ium iodide	C[n+]1ccccc1Cl.[I-]
+Metconazole	CC1(CCC(C1(CN2C=NC=N2)O)CC3=CC=C(C=C3)Cl)C
+Ethidimuron	CCS(=O)(=O)C1=NN=C(S1)N(C)C(=O)NC
 Mesembrenol	CN1CC[C@]2([C@@H]1C[C@@H](C=C2)O)C3=CC(=C(C=C3)OC)OC
 Nybomycin	CC1=CC(=O)N2COC3=C2C1=CC4=C3N(C(=O)C=C4CO)C
+Rimsulfuron	CCS(=O)(=O)C1=C(N=CC=C1)S(=O)(=O)NC(=O)NC2=NC(=CC(=N2)OC)OC
 Cymoxanil	CCNC(=O)NC(=O)/C(=N/OC)/C#N
 MDMB-FUBTHINACA	O=C(N[C@H](C(OC)=O)C(C)(C)C)C1=NN(CC2=CC=C(F)C=C2)C3=C1CCCC3
 Thionyl chloride fluoride	O=S(F)Cl
+Hymexazol	CC1=CC(=O)NO1
+Dithianon	C1=CC=C2C(=C1)C(=O)C3=C(C2=O)SC(=C(S3)C#N)C#N
 Tetraconazole	C1=CC(=C(C=C1Cl)Cl)C(CN2C=NC=N2)COC(C(F)F)(F)F
 4-Chlorocathinone	CC(C(=O)C1=CC=C(C=C1)Cl)N
 Turbinmicin	C/C=C/C=C/C=C/C(=O)O[C@@H]1C=CC[C@@H]2[C@@H]1OC3=C4C5=C(C(=C3C2=O)O)[C@@]6([C@H](C[C@H]5OCO4)C(=O)C7=C(C6=O)C(=O)NC(=C7)C)O
-3-Fluorophenetrazine	CCC1NCCOC1C2=CC(=CC=C2)F
 Closthioamide	C1=CC(=CC=C1C(=S)NCCC(=S)NCCC(=S)NCCCNC(=S)CCNC(=S)CCNC(=S)C2=CC=C(C=C2)O)O
+2-Bromomethcathinone	CC(C(=O)C1=CC=CC=C1Br)NC
