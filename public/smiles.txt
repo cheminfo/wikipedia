@@ -25393,6 +25393,8 @@ Metconazole	CC1(CCC(C1(CN2C=NC=N2)O)CC3=CC=C(C=C3)Cl)C
 Ethidimuron	CCS(=O)(=O)C1=NN=C(S1)N(C)C(=O)NC
 Mesembrenol	CN1CC[C@]2([C@@H]1C[C@@H](C=C2)O)C3=CC(=C(C=C3)OC)OC
 Nybomycin	CC1=CC(=O)N2COC3=C2C1=CC4=C3N(C(=O)C=C4CO)C
+Fenazaquin	CC(C)(C)C1=CC=C(C=C1)CCOC2=NC=NC3=CC=CC=C32
+Prometryn	CC(C)NC1=NC(=NC(=N1)SC)NC(C)C
 Rimsulfuron	CCS(=O)(=O)C1=C(N=CC=C1)S(=O)(=O)NC(=O)NC2=NC(=CC(=N2)OC)OC
 Cymoxanil	CCNC(=O)NC(=O)/C(=N/OC)/C#N
 MDMB-FUBTHINACA	O=C(N[C@H](C(OC)=O)C(C)(C)C)C1=NN(CC2=CC=C(F)C=C2)C3=C1CCCC3
@@ -25402,5 +25404,6 @@ Dithianon	C1=CC=C2C(=C1)C(=O)C3=C(C2=O)SC(=C(S3)C#N)C#N
 Tetraconazole	C1=CC(=C(C=C1Cl)Cl)C(CN2C=NC=N2)COC(C(F)F)(F)F
 4-Chlorocathinone	CC(C(=O)C1=CC=C(C=C1)Cl)N
 Turbinmicin	C/C=C/C=C/C=C/C(=O)O[C@@H]1C=CC[C@@H]2[C@@H]1OC3=C4C5=C(C(=C3C2=O)O)[C@@]6([C@H](C[C@H]5OCO4)C(=O)C7=C(C6=O)C(=O)NC(=C7)C)O
+Morolic acid	C[C@@]12CC[C@]3(CCC(C=C3[C@H]1CC[C@H]4[C@]2(CC[C@@H]5[C@@]4(CC[C@@H](C5(C)C)O)C)C)(C)C)C(=O)O
 Closthioamide	C1=CC(=CC=C1C(=S)NCCC(=S)NCCC(=S)NCCCNC(=S)CCNC(=S)CCNC(=S)C2=CC=C(C=C2)O)O
 2-Bromomethcathinone	CC(C(=O)C1=CC=CC=C1Br)NC
